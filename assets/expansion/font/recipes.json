@@ -407,7 +407,7 @@
       "type": "bitmap",
       "file": "expansion:pictures/recipes/tesla_coil.png",
       "ascent": 8,
-      "height": 58,
+      "height": 77,
       "chars": [
         "\uff2c"
       ]
@@ -869,6 +869,51 @@
       "height": 58,
       "chars": [
         "\uff5f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/superconductor.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\uff60"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/reactor.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\uff61"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/guidebook.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\uff62"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/fuel_cell_mk3.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\uff63"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/voltameter.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\uff64"
       ]
     }
   ]

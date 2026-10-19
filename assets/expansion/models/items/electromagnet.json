@@ -2,176 +2,78 @@
 	"format_version": "1.21.11",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "expansion:items/elektromagnet",
+		"2": "expansion:items/elektromagnet",
 		"particle": "expansion:items/elektromagnet"
 	},
 	"elements": [
 		{
-			"name": "elektromagnet_0",
-			"from": [6, 10, 7.5],
-			"to": [10, 16, 8.5],
+			"name": "elektromagnet",
+			"from": [3, 1, 7.5],
+			"to": [13, 15, 8.5],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
 			"faces": {
-				"north": {"uv": [10, 0, 6, 6], "texture": "#1"},
-				"east": {"uv": [9, 0, 10, 6], "texture": "#1"},
-				"south": {"uv": [6, 0, 10, 6], "texture": "#1"},
-				"west": {"uv": [6, 0, 7, 6], "texture": "#1"},
-				"up": {"uv": [6, 0, 10, 1], "texture": "#1"},
-				"down": {"uv": [6, 5, 10, 6], "texture": "#1"}
+				"north": {"uv": [13, 1, 3, 15], "texture": "#2"},
+				"east": {"uv": [12, 1, 13, 15], "texture": "#2"},
+				"south": {"uv": [3, 1, 13, 15], "texture": "#2"},
+				"west": {"uv": [3, 1, 4, 15], "texture": "#2"},
+				"up": {"uv": [3, 1, 13, 2], "texture": "#2"},
+				"down": {"uv": [3, 14, 13, 15], "texture": "#2"}
 			}
 		},
 		{
-			"name": "elektromagnet_1",
-			"from": [4, 1, 7.5],
-			"to": [6, 15, 8.5],
+			"name": "elektromagnet",
+			"from": [2, 12, 7.5],
+			"to": [3, 14, 8.5],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
 			"faces": {
-				"north": {"uv": [6, 1, 4, 15], "texture": "#1"},
-				"east": {"uv": [5, 1, 6, 15], "texture": "#1"},
-				"south": {"uv": [4, 1, 6, 15], "texture": "#1"},
-				"west": {"uv": [4, 1, 5, 15], "texture": "#1"},
-				"up": {"uv": [4, 1, 6, 2], "texture": "#1"},
-				"down": {"uv": [4, 14, 6, 15], "texture": "#1"}
+				"north": {"uv": [3, 2, 2, 4], "texture": "#2"},
+				"east": {"uv": [2, 2, 3, 4], "texture": "#2"},
+				"south": {"uv": [2, 2, 3, 4], "texture": "#2"},
+				"west": {"uv": [2, 2, 3, 4], "texture": "#2"},
+				"up": {"uv": [2, 2, 3, 3], "texture": "#2"},
+				"down": {"uv": [2, 3, 3, 4], "texture": "#2"}
 			}
 		},
 		{
-			"name": "elektromagnet_2",
-			"from": [10, 1, 7.5],
-			"to": [12, 15, 8.5],
+			"name": "elektromagnet",
+			"from": [13, 12, 7.5],
+			"to": [14, 14, 8.5],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
 			"faces": {
-				"north": {"uv": [12, 1, 10, 15], "texture": "#1"},
-				"east": {"uv": [11, 1, 12, 15], "texture": "#1"},
-				"south": {"uv": [10, 1, 12, 15], "texture": "#1"},
-				"west": {"uv": [10, 1, 11, 15], "texture": "#1"},
-				"up": {"uv": [10, 1, 12, 2], "texture": "#1"},
-				"down": {"uv": [10, 14, 12, 15], "texture": "#1"}
+				"north": {"uv": [14, 2, 13, 4], "texture": "#2"},
+				"east": {"uv": [13, 2, 14, 4], "texture": "#2"},
+				"south": {"uv": [13, 2, 14, 4], "texture": "#2"},
+				"west": {"uv": [13, 2, 14, 4], "texture": "#2"},
+				"up": {"uv": [13, 2, 14, 3], "texture": "#2"},
+				"down": {"uv": [13, 3, 14, 4], "texture": "#2"}
 			}
 		},
 		{
-			"name": "elektromagnet_3",
-			"from": [3, 2, 7.5],
-			"to": [4, 14, 8.5],
+			"name": "elektromagnet",
+			"from": [2, 2, 7.5],
+			"to": [3, 5, 8.5],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
 			"faces": {
-				"north": {"uv": [4, 2, 3, 14], "texture": "#1"},
-				"east": {"uv": [3, 2, 4, 14], "texture": "#1"},
-				"south": {"uv": [3, 2, 4, 14], "texture": "#1"},
-				"west": {"uv": [3, 2, 4, 14], "texture": "#1"},
-				"up": {"uv": [3, 2, 4, 3], "texture": "#1"},
-				"down": {"uv": [3, 13, 4, 14], "texture": "#1"}
+				"north": {"uv": [3, 11, 2, 14], "texture": "#2"},
+				"east": {"uv": [2, 11, 3, 14], "texture": "#2"},
+				"south": {"uv": [2, 11, 3, 14], "texture": "#2"},
+				"west": {"uv": [2, 11, 3, 14], "texture": "#2"},
+				"up": {"uv": [2, 11, 3, 12], "texture": "#2"},
+				"down": {"uv": [2, 13, 3, 14], "texture": "#2"}
 			}
 		},
 		{
-			"name": "elektromagnet_4",
-			"from": [12, 2, 7.5],
-			"to": [13, 14, 8.5],
+			"name": "elektromagnet",
+			"from": [13, 2, 7.5],
+			"to": [14, 5, 8.5],
 			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
 			"faces": {
-				"north": {"uv": [13, 2, 12, 14], "texture": "#1"},
-				"east": {"uv": [12, 2, 13, 14], "texture": "#1"},
-				"south": {"uv": [12, 2, 13, 14], "texture": "#1"},
-				"west": {"uv": [12, 2, 13, 14], "texture": "#1"},
-				"up": {"uv": [12, 2, 13, 3], "texture": "#1"},
-				"down": {"uv": [12, 13, 13, 14], "texture": "#1"}
-			}
-		},
-		{
-			"name": "elektromagnet_5",
-			"from": [2, 3, 7.5],
-			"to": [3, 13, 8.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
-			"faces": {
-				"north": {"uv": [3, 3, 2, 13], "texture": "#1"},
-				"east": {"uv": [2, 3, 3, 13], "texture": "#1"},
-				"south": {"uv": [2, 3, 3, 13], "texture": "#1"},
-				"west": {"uv": [2, 3, 3, 13], "texture": "#1"},
-				"up": {"uv": [2, 3, 3, 4], "texture": "#1"},
-				"down": {"uv": [2, 12, 3, 13], "texture": "#1"}
-			}
-		},
-		{
-			"name": "elektromagnet_6",
-			"from": [13, 3, 7.5],
-			"to": [14, 13, 8.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
-			"faces": {
-				"north": {"uv": [14, 3, 13, 13], "texture": "#1"},
-				"east": {"uv": [13, 3, 14, 13], "texture": "#1"},
-				"south": {"uv": [13, 3, 14, 13], "texture": "#1"},
-				"west": {"uv": [13, 3, 14, 13], "texture": "#1"},
-				"up": {"uv": [13, 3, 14, 4], "texture": "#1"},
-				"down": {"uv": [13, 12, 14, 13], "texture": "#1"}
-			}
-		},
-		{
-			"name": "elektromagnet_7",
-			"from": [1, 4, 7.5],
-			"to": [2, 12, 8.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
-			"faces": {
-				"north": {"uv": [2, 4, 1, 12], "texture": "#1"},
-				"east": {"uv": [1, 4, 2, 12], "texture": "#1"},
-				"south": {"uv": [1, 4, 2, 12], "texture": "#1"},
-				"west": {"uv": [1, 4, 2, 12], "texture": "#1"},
-				"up": {"uv": [1, 4, 2, 5], "texture": "#1"},
-				"down": {"uv": [1, 11, 2, 12], "texture": "#1"}
-			}
-		},
-		{
-			"name": "elektromagnet_8",
-			"from": [14, 4, 7.5],
-			"to": [15, 12, 8.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
-			"faces": {
-				"north": {"uv": [15, 4, 14, 12], "texture": "#1"},
-				"east": {"uv": [14, 4, 15, 12], "texture": "#1"},
-				"south": {"uv": [14, 4, 15, 12], "texture": "#1"},
-				"west": {"uv": [14, 4, 15, 12], "texture": "#1"},
-				"up": {"uv": [14, 4, 15, 5], "texture": "#1"},
-				"down": {"uv": [14, 11, 15, 12], "texture": "#1"}
-			}
-		},
-		{
-			"name": "elektromagnet_9",
-			"from": [0, 6, 7.5],
-			"to": [1, 10, 8.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
-			"faces": {
-				"north": {"uv": [1, 6, 0, 10], "texture": "#1"},
-				"east": {"uv": [0, 6, 1, 10], "texture": "#1"},
-				"south": {"uv": [0, 6, 1, 10], "texture": "#1"},
-				"west": {"uv": [0, 6, 1, 10], "texture": "#1"},
-				"up": {"uv": [0, 6, 1, 7], "texture": "#1"},
-				"down": {"uv": [0, 9, 1, 10], "texture": "#1"}
-			}
-		},
-		{
-			"name": "elektromagnet_10",
-			"from": [15, 6, 7.5],
-			"to": [16, 10, 8.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
-			"faces": {
-				"north": {"uv": [16, 6, 15, 10], "texture": "#1"},
-				"east": {"uv": [15, 6, 16, 10], "texture": "#1"},
-				"south": {"uv": [15, 6, 16, 10], "texture": "#1"},
-				"west": {"uv": [15, 6, 16, 10], "texture": "#1"},
-				"up": {"uv": [15, 6, 16, 7], "texture": "#1"},
-				"down": {"uv": [15, 9, 16, 10], "texture": "#1"}
-			}
-		},
-		{
-			"name": "elektromagnet_11",
-			"from": [6, 0, 7.5],
-			"to": [10, 6, 8.5],
-			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 7.5]},
-			"faces": {
-				"north": {"uv": [10, 10, 6, 16], "texture": "#1"},
-				"east": {"uv": [9, 10, 10, 16], "texture": "#1"},
-				"south": {"uv": [6, 10, 10, 16], "texture": "#1"},
-				"west": {"uv": [6, 10, 7, 16], "texture": "#1"},
-				"up": {"uv": [6, 10, 10, 11], "texture": "#1"},
-				"down": {"uv": [6, 15, 10, 16], "texture": "#1"}
+				"north": {"uv": [14, 11, 13, 14], "texture": "#2"},
+				"east": {"uv": [13, 11, 14, 14], "texture": "#2"},
+				"south": {"uv": [13, 11, 14, 14], "texture": "#2"},
+				"west": {"uv": [13, 11, 14, 14], "texture": "#2"},
+				"up": {"uv": [13, 11, 14, 12], "texture": "#2"},
+				"down": {"uv": [13, 13, 14, 14], "texture": "#2"}
 			}
 		}
 	],
@@ -214,7 +116,14 @@
 			"origin": [8, 8, 8],
 			"scope": 0,
 			"color": 0,
-			"children": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+			"children": []
+		},
+		{
+			"name": "elektromagnet",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4]
 		}
 	]
 }

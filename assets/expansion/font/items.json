@@ -780,6 +780,33 @@
       "chars": [
         "\uff55"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:items/superconductor.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        "\uff56"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:items/reactor.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        "\uff57"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:items/guidebook.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        "\uff58"
+      ]
     }
   ]
 }

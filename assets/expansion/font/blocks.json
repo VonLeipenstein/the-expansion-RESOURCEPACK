@@ -37,7 +37,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/compressor/icon.png",
-      "ascent": 29,
+      "ascent": 28,
       "height": 42.7,
       "chars": [
         "\uff03"
@@ -46,7 +46,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/oxygenator/icon.png",
-      "ascent": 8,
+      "ascent": 7,
       "height": 21.3,
       "chars": [
         "\uff04"
@@ -55,7 +55,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/terraformer/icon.png",
-      "ascent": 8,
+      "ascent": 7,
       "height": 21.3,
       "chars": [
         "\uff05"
@@ -64,7 +64,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/planetarium/icon.png",
-      "ascent": 8,
+      "ascent": 7,
       "height": 21.3,
       "chars": [
         "\uff06"
@@ -73,7 +73,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/extractor/icon.png",
-      "ascent": 29,
+      "ascent": 28,
       "height": 42.7,
       "chars": [
         "\uff07"
@@ -82,7 +82,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/enhancer/icon.png",
-      "ascent": 29,
+      "ascent": 28,
       "height": 42.7,
       "chars": [
         "\uff08"
@@ -91,7 +91,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/tesla_coil/icon.png",
-      "ascent": 29,
+      "ascent": 28,
       "height": 42.7,
       "chars": [
         "\uff09"
@@ -100,7 +100,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/crafting_table_icon.png",
-      "ascent": 8,
+      "ascent": 7,
       "height": 21.3,
       "chars": [
         "\uff0a"
@@ -136,7 +136,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/modstation/icon.png",
-      "ascent": 8,
+      "ascent": 7,
       "height": 21.3,
       "chars": [
         "\uff0e"
@@ -154,7 +154,7 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/launch_control/icon.png",
-      "ascent": 8,
+      "ascent": 7,
       "height": 16,
       "chars": [
         "\uff10"
@@ -167,6 +167,15 @@
       "height": 64,
       "chars": [
         "\uff11"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:blocks/voltameter/icon.png",
+      "ascent": 7,
+      "height": 21.3,
+      "chars": [
+        "\uff12"
       ]
     }
   ]
