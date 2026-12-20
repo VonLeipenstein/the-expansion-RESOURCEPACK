@@ -9,14 +9,14 @@
 	"exp_moonstudy_1"	:"§7The Moon§f is beautiful tonight! I wonder what it's like to be up there...\nI might learn some new things if I keep watching...\n",
 	"exp_moonstudy_2"	:"§b§lRevelation 1:§f§r\n§7The Moon§f bears heavy resemblance with... §eCheese?§f \n§b§o[Moon Study Progress: 20%%]\n",
 	"exp_moonstudy_3"	:"§b§lRevelation 2:§f§r\n§7§mThe Moon§f§m is oddly small?§r \n§7The Moon§f seems to be VERY far away. \n§b§o[Moon Study Progress: 40%%]\n",
-	"exp_moonstudy_4"	:"§b§lRevelation 3:§f§r\nI need to travel very fast to espace the §aEarths§f gravitational forces... \n§b§o[Moon Study Progress: 60%%]\n",
+	"exp_moonstudy_4"	:"§b§lRevelation 3:§f§r\nI need to travel very fast to escape §aEarth's§f gravitational forces... \n§b§o[Moon Study Progress: 60%%]\n",
 	"exp_moonstudy_5"	:"§b§lRevelation 4:§f§r\nMaybe I can use explosives to blast myself to §7The Moon?§f It's only rocket science after all. \n§b§o[Moon Study Progress: 80%%]\n",
-	"exp_moonstudy_6"	:"The stars revealed their secrets to me! I invented §4§lspacetravel! \n§b§o[Moon Study Progress: 100%%]\n",
+	"exp_moonstudy_6"	:"The stars revealed their secrets to me! I invented §4§lspace travel! \n§b§o[Moon Study Progress: 100%%]\n",
 
-	"exp_guide1_name"		:"Guide To Spacetravel",
-	"exp_guide1_title"		:"§l      Guide To \n    Spacetravel\n",
+	"exp_guide1_name"		:"Guide To Space Travel",
+	"exp_guide1_title"		:"§l      Guide To \n    Space Travel\n",
 	"exp_guide1_desc"		:"\nThis book will guide you on your journey to the stars.",
-	"exp_guide1_signature"	:"\nGodspeed! §o\n~VonLeipenstein",
+	"exp_guide1_signature"	:"\nGodspeed! §o\n~Von_Leipenstein",
 
 	"exp_guide1_contents"					:"§l Table Of Contents\n",
 	"exp_guide1_contents_chapter1"			:"§3§n\nIntroduction\n",
@@ -191,7 +191,7 @@
 	"exp_blocks_voltameter_guidelore"	:"\n§7Synthesizes §9§lHydrogen§r§7\nand §c§lOxygen§r§7 from water.",
 	
 	"exp_blocks_infuser_name"	:"Infuser",
-	"exp_blocks_infuser_tip1"	:"§7 • Infuses Titanium with Nebulite Crystals to make Nebularium.",
+	"exp_blocks_infuser_tip1"	:"§7 • Infuses Titanium with Nebulite Crystals to make Nebulanium.",
 	"exp_blocks_infuser_tip2"	:"§7 • Powered by Venusian Lightning.",
 
 
@@ -464,7 +464,7 @@
 	"exp_items_rocketsegment_cargo_tip1"		:"§7Grants a Rocket inventory",
 	"exp_items_rocketsegment_cargo_guidelore"	:"§7\nGrants a Rocket inventory",
 
-	"exp_items_rocketsegment_thruster"			:"Auxillary Thruster",
+	"exp_items_rocketsegment_thruster"			:"Auxiliary Thruster",
 	"exp_items_rocketsegment_thruster_tip1"		:"§7Supplies additional Thrust",
 	"exp_items_rocketsegment_thruster_guidelore":"§7\nSupplies additional Thrust",
 
