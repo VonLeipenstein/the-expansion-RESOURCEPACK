@@ -1,0 +1,18 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uE000": -147,
+        "\uE001": -1
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/blue_book_overlay.png",
+      "ascent": 36,
+      "height": 180,
+      "chars": ["\uE002\uE003"]
+    }
+  ]
+}
