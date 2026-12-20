@@ -284,9 +284,9 @@
 
 	"exp_vehicles_buggy_name":"Buggy Lunar",
 	"exp_vehicles_buggy_tip1":"§b- Clique esquerdo quando colocado para pegar de volta.",
-	"exp_vehicles_buggy_tip2":"§b- O buggy funciona com energia solar.",
-	"exp_vehicles_buggy_tip3":"§b- Ajuste a velocidade selecionando slots diferentes na barra de atalhos.",
-	"exp_vehicles_buggy_tip4":"§b- Clique direito quando colocado para entrar.",
+	"exp_vehicles_buggy_tip2":"§6 • Superior esquerdo: Velocidade",
+	"exp_vehicles_buggy_tip3":"§b • Meio esquerdo: Equipamento",
+	"exp_vehicles_buggy_tip4":"§a • Inferior esquerdo: Direção",
 	"exp_vehicles_lunarmodule_name":"Módulo Lunar",
 	"exp_vehicles_lunarmodule_tip1":"§b- Clique esquerdo quando colocado para pegar de volta.",
 	"exp_vehicles_lunarmodule_tip2":"§b- Entre e clique no botão para lançar.",

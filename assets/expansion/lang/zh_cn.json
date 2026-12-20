@@ -248,9 +248,9 @@
 
 	"exp_vehicles_buggy_name":"月球车",
 	"exp_vehicles_buggy_tip1":"§b- 放置时左键点击可拾回.",
-	"exp_vehicles_buggy_tip2":"§b- 这辆越野车靠太阳能运行.",
-	"exp_vehicles_buggy_tip3":"§b- 通过选择不同的快捷栏来调整速度.",
-	"exp_vehicles_buggy_tip4":"§b- 放置时右键点击进入.",
+	"exp_vehicles_buggy_tip2":"§6 • 左上：速度",
+	"exp_vehicles_buggy_tip3":"§b • 左中：装备",
+	"exp_vehicles_buggy_tip4":"§a • 左下：操控",
 	"exp_vehicles_lunarmodule_name":"登月舱",
 	"exp_vehicles_lunarmodule_tip1":"§b- 放置时左键点击可拾回.",
 	"exp_vehicles_lunarmodule_tip2":"§b- 进入并点击按钮发射.",
