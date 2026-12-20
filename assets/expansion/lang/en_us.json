@@ -109,6 +109,7 @@
 	"exp_guide1_spaceship_tip"		:"\n§7Conquer Space!",
 	"exp_guide1_oxygentank_lore":"\n§71. Refills your suits §c§lOxygen§r§7 tank.\n2. Add as a §9§lModule§r§7 to your suit using the §9§lEnhancer",
 	"exp_guide1_oxygentankmk2_lore":"\n§7Holds more §c§lOxygen§r§7!",
+	"exp_guide1_oxygentankmk3_lore":"\n§7Holds even more §c§lOxygen§r§7!",
 
 	"exp_guide1_moon"		:"§r§l      The Moon\n", 
 	"exp_guide1_mars"		:"§l        Mars\n", 
