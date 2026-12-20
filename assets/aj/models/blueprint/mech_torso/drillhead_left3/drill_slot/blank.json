@@ -1,0 +1,7 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"parent": "aj:blueprint/mech_torso/drillhead_left3/drill_slot",
+	"textures": {
+		"slot_drill_slot": "aj:blueprint/mech_torso/blank"
+	}
+}

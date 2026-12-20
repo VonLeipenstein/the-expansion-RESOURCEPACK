@@ -1,0 +1,26 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:custom_model_data",
+		"index": 2,
+		"cases": [
+			{
+				"when": "blank",
+				"model": {
+					"type": "minecraft:model",
+					"model": "aj:blueprint/mech_torso/rocket_right/rocket_slot/blank",
+					"tints": [
+						{"type": "minecraft:dye", "default": [1, 1, 1]}
+					]
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "aj:blueprint/mech_torso/rocket_right/rocket_slot",
+			"tints": [
+				{"type": "minecraft:dye", "default": [1, 1, 1]}
+			]
+		}
+	}
+}

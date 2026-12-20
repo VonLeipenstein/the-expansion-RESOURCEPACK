@@ -1,0 +1,7 @@
+{
+	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
+	"parent": "aj:blueprint/mech_torso/barrel3/autocannon_slot",
+	"textures": {
+		"slot_autocannon_slot": "aj:blueprint/mech_torso/blank"
+	}
+}
