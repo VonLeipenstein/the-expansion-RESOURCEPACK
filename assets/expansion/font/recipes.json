@@ -942,6 +942,15 @@
       "chars": [
         "\uff67"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/infuser.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\uff68"
+      ]
     }
   ]
 }

@@ -177,6 +177,15 @@
       "chars": [
         "\uff12"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:blocks/infuser/icon.png",
+      "ascent": 10,
+      "height": 21.3,
+      "chars": [
+        "\uff13"
+      ]
     }
   ]
 }
