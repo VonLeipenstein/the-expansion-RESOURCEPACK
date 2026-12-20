@@ -190,6 +190,9 @@
 	"exp_blocks_voltameter_tip2"	:"§7 • Fills Oxygen Tanks and Fuel Cells.",
 	"exp_blocks_voltameter_tip3"	:"§7 • Place under a water source.",
 	"exp_blocks_voltameter_guidelore"	:"\n§7Synthesizes §9§lHydrogen§r§7\nand §c§lOxygen§r§7 from water.",
+	"exp_blocks_voltameter_guitip1" : "§fPlace an Oxygen Tank in the left slot to fill it.",
+	"exp_blocks_voltameter_guitip2" : "§fPlace a Fuel Cell in the right slot to fill it with Hydrogen.",
+	"exp_blocks_voltameter_guitip3" : "§fPlace the Voltameter under a water source.",
 	
 	"exp_blocks_infuser_name"	:"Infuser",
 	"exp_blocks_infuser_tip1"	:"§7 • Infuses Titanium with Nebulite Crystals to make Nebulanium.",

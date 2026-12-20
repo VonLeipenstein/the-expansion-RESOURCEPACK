@@ -197,6 +197,9 @@
 	"exp_blocks_extractor_guitip1":"Coloque obsidiana chorosa em cima do bloco.",
 	"exp_blocks_extractor_guitip2":"Aguarde a extração terminar.",
 	"exp_blocks_extractor_guitip3":"§5§lLacrymae§r§f aparecerá no slot acima.",
+	"exp_blocks_voltameter_guitip1":"§fColoque um tanque de oxigênio no slot à esquerda para enchê-lo.",
+	"exp_blocks_voltameter_guitip2":"§fColoque uma célula de combustível no slot à direita para enchê-la com hidrogênio.",
+	"exp_blocks_voltameter_guitip3":"§fColoque o voltâmetro sob uma fonte de água.",
 
 	"exp_blocks_oxygenator_name":"Oxigenador",
 	"exp_blocks_oxygenator_tip1":"§b- Fornece oxigênio em espaços fechados.",
