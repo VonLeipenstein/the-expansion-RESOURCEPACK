@@ -19,64 +19,140 @@
                     "model": "expansion:vehicles/rocket/class1/fuel"
                 },
                 {
-                    "type": "minecraft:range_dispatch",
+                    "type": "minecraft:select",
                     "property": "minecraft:custom_model_data",
-                    "index": 0,
-                    "entries": [
-                        {
-                        "threshold": 0,
-                        "model": {
-                            "type": "minecraft:model",
-                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/0"
-                        }
-                        },
-                        {
-                        "threshold": 10,
-                        "model": {
-                            "type": "minecraft:model",
-                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/20"
-                        }
-                        },
-                        {
-                        "threshold": 30,
-                        "model": {
-                            "type": "minecraft:model",
-                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/40"
-                        }
-                        },
-                        {
-                        "threshold": 40,
-                        "model": {
-                            "type": "minecraft:model",
-                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/50"
-                        }
-                        },
-                        {
-                        "threshold": 60,
-                        "model": {
-                            "type": "minecraft:model",
-                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/60"
-                        }
-                        },
-                        {
-                        "threshold": 80,
-                        "model": {
-                            "type": "minecraft:model",
-                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/80"
-                        }
-                        },
-                        {
-                        "threshold": 90,
-                        "model": {
-                            "type": "minecraft:model",
-                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/100"
-                        }
-                        }
-                    ],
                     "fallback": {
                         "type": "minecraft:model",
-                        "model": "expansion:vehicles/rocket/class1/fuel_indicator/0"
-                    }
+                        "model": "expansion:vehicles/rocket/class1/fuel_indicator/hydrogen/0"
+                    },
+                    "cases": [
+                        {
+                            "when": "hydrogen",
+                            "model": {
+                                "type": "minecraft:range_dispatch",
+                                "property": "minecraft:custom_model_data",
+                                "index": 0,
+                                "entries": [
+                                    {
+                                        "threshold": 0,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/hydrogen/0"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 10,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/hydrogen/20"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 30,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/hydrogen/40"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 40,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/hydrogen/50"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 60,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/hydrogen/60"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 80,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/hydrogen/80"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 90,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/hydrogen/100"
+                                        }
+                                    }
+                                ],
+                                "fallback": {
+                                    "type": "minecraft:model",
+                                    "model": "expansion:vehicles/rocket/class1/fuel_indicator/hydrogen/0"
+                                }
+                            }
+                        },
+                        {
+                            "when": "lacrymae",
+                            "model": {
+                                "type": "minecraft:range_dispatch",
+                                "property": "minecraft:custom_model_data",
+                                "index": 0,
+                                "entries": [
+                                    {
+                                        "threshold": 0,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/lacrymae/0"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 10,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/lacrymae/20"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 30,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/lacrymae/40"
+                                    }
+                                    },
+                                    {
+                                        "threshold": 40,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/lacrymae/50"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 60,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/lacrymae/60"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 80,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/lacrymae/80"
+                                        }
+                                    },
+                                    {
+                                        "threshold": 90,
+                                        "model": {
+                                            "type": "minecraft:model",
+                                            "model": "expansion:vehicles/rocket/class1/fuel_indicator/lacrymae/100"
+                                        }
+                                    }
+                                ],
+                                "fallback": {
+                                    "type": "minecraft:model",
+                                    "model": "expansion:vehicles/rocket/class1/fuel_indicator/lacrymae/0"
+                                }
+                            }
+                        }
+                    ]
                 }
             ]
         }

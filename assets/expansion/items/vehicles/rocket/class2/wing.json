@@ -7,13 +7,13 @@
                 "when": "gui",
                 "model": {
                     "type": "model",
-                    "model": "expansion:items/rocket/class2/engine"
+                    "model": "expansion:items/rocket/class2/wing"
                 }
             }
         ],
         "fallback": {
             "type": "model",
-            "model": "expansion:vehicles/rocket/class2/engine_hauler"
+            "model": "expansion:vehicles/rocket/class2/wing"
         }
     }
 }

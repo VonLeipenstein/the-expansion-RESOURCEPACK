@@ -807,6 +807,33 @@
       "chars": [
         "\uff58"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:items/rocket/class2/wing.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        "\uff59"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:items/rocket/class2/hauler.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        "\uff5a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:items/rocket/class1/explorer.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        "\uff5b"
+      ]
     }
   ]
 }

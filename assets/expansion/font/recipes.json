@@ -915,6 +915,33 @@
       "chars": [
         "\uff64"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/class2_wing.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\uff65"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/class2_hauler.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\uff66"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/class1_explorer.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\uff67"
+      ]
     }
   ]
 }
