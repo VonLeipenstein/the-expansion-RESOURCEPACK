@@ -554,5 +554,17 @@
 	"exp_vehicles_buggy_dismantle": "Use a chave novamente para desmontar o Buggy Lunar e soltar as peças, melhorias e célula de combustível.",
 	"exp_modules_mk1": "§f Mk1",
 	"exp_modules_mk2": "§f Mk2",
-	"exp_modules_mk3": "§f Mk3"
+	"exp_modules_mk3": "§f Mk3",
+    "exp_vehicles_buggy_name_afterburner": "Pós-combustor",
+    "exp_vehicles_buggy_name_hopper": "Propulsores de salto",
+    "exp_vehicles_buggy_name_lockdown": "Freio de emergência",
+    "exp_vehicles_buggy_action_trigger": "Segure [%s] para ativar",
+    "exp_vehicles_buggy_action_afterburner": "Aumento breve de velocidade em movimento",
+    "exp_vehicles_buggy_action_hopper": "Salte sobre obstáculos a partir do chão",
+    "exp_vehicles_buggy_action_lockdown": "Pare imediatamente e interrompa a derrapagem",
+    "exp_vehicles_buggy_bonus_boost_duration": "Impulso mais longo",
+    "exp_vehicles_buggy_bonus_action_recharge": "Recarga mais rápida",
+    "exp_vehicles_buggy_hud_ability": "\nHabilidade: ",
+    "exp_vehicles_buggy_hud_ready": "Pronta",
+    "exp_vehicles_buggy_hud_recharge": "%s s"
 }

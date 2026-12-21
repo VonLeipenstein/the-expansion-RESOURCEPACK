@@ -901,5 +901,17 @@
 	"exp_vehicles_buggy_hud_fuel": "\nFuel:\n",
 	"exp_vehicles_buggy_hud_velocity": "%1$s.%2$s %3$s",
 	"exp_vehicles_buggy_hud_unit": "b/s",
-	"exp_vehicles_buggy_hud_percent": "%s%%"
+	"exp_vehicles_buggy_hud_percent": "%s%%",
+    "exp_vehicles_buggy_name_afterburner": "Afterburner",
+    "exp_vehicles_buggy_name_hopper": "Jump Jets",
+    "exp_vehicles_buggy_name_lockdown": "Emergency Brake",
+    "exp_vehicles_buggy_action_trigger": "Hold [%s] to activate",
+    "exp_vehicles_buggy_action_afterburner": "Brief speed boost while moving",
+    "exp_vehicles_buggy_action_hopper": "Hop over obstacles from solid ground",
+    "exp_vehicles_buggy_action_lockdown": "Stop instantly and cancel drifting",
+    "exp_vehicles_buggy_bonus_boost_duration": "Longer boost",
+    "exp_vehicles_buggy_bonus_action_recharge": "Shorter cooldown",
+    "exp_vehicles_buggy_hud_ability": "\nAbility: ",
+    "exp_vehicles_buggy_hud_ready": "Ready",
+    "exp_vehicles_buggy_hud_recharge": "%s s"
 }

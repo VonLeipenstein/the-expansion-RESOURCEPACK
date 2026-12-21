@@ -499,5 +499,17 @@
 	"exp_vehicles_buggy_dismantle": "再次使用扳手即可拆解月球车，掉落零件、升级和燃料电池。",
 	"exp_modules_mk1": "§f Mk1",
 	"exp_modules_mk2": "§f Mk2",
-	"exp_modules_mk3": "§f Mk3"
+	"exp_modules_mk3": "§f Mk3",
+    "exp_vehicles_buggy_name_afterburner": "加力燃烧器",
+    "exp_vehicles_buggy_name_hopper": "跳跃喷射器",
+    "exp_vehicles_buggy_name_lockdown": "紧急制动器",
+    "exp_vehicles_buggy_action_trigger": "按住 [%s] 激活",
+    "exp_vehicles_buggy_action_afterburner": "行驶时短暂加速",
+    "exp_vehicles_buggy_action_hopper": "从地面起跳，越过障碍",
+    "exp_vehicles_buggy_action_lockdown": "立即停车并结束漂移",
+    "exp_vehicles_buggy_bonus_boost_duration": "加速持续更久",
+    "exp_vehicles_buggy_bonus_action_recharge": "冷却时间缩短",
+    "exp_vehicles_buggy_hud_ability": "\n技能：",
+    "exp_vehicles_buggy_hud_ready": "就绪",
+    "exp_vehicles_buggy_hud_recharge": "%s 秒"
 }
