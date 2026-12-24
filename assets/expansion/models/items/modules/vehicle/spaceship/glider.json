@@ -1,0 +1,7 @@
+{
+	"parent": "expansion:items/modules/vehicle/icon_template",
+	"textures": {
+		"0": "expansion:items/modules/vehicle/spaceship/glider",
+		"particle": "expansion:items/modules/vehicle/spaceship/glider"
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"textures": {
+		"0": "expansion:blocks/portal/portal_no_match",
+		"particle": "expansion:blocks/portal/portal_no_match"
+	},
+	"elements": [
+		{
+			"from": [
+				-8,
+				-6.9325,
+				7.97
+			],
+			"to": [
+				24,
+				25.0675,
+				8.03
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						10,
+						0.0,
+						12,
+						3.2
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						10,
+						0.0,
+						12,
+						3.2
+					],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}

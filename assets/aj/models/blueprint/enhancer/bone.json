@@ -2,6 +2,10 @@
 	"credit": "Made with Animated Java (https://github.com/Animated-Java/animated-java) via Blockbench",
 	"textures": {
 		"1": "aj:blueprint/enhancer/texture",
+		"block": "expansion:blocks/enhancer/block",
+		"side": "expansion:blocks/enhancer/side",
+		"top": "expansion:blocks/enhancer/top",
+		"bottom": "expansion:blocks/machine_bottom",
 		"particle": "minecraft:item/pufferfish"
 	},
 	"display": {
@@ -21,28 +25,28 @@
 			},
 			"faces": {
 				"north": {
-					"uv": [0, 0, 2, 2],
-					"texture": "#1"
+					"uv": [0, 0, 16, 16],
+					"texture": "#block"
 				},
 				"east": {
-					"uv": [0, 2.125, 2, 4.125],
-					"texture": "#1"
+					"uv": [0, 0, 16, 16],
+					"texture": "#side"
 				},
 				"south": {
-					"uv": [2.125, 0, 4.125, 2],
-					"texture": "#1"
+					"uv": [0, 0, 16, 16],
+					"texture": "#block"
 				},
 				"west": {
-					"uv": [2.125, 2.125, 4.125, 4.125],
-					"texture": "#1"
+					"uv": [0, 0, 16, 16],
+					"texture": "#side"
 				},
 				"up": {
-					"uv": [2, 6.25, 0, 4.25],
-					"texture": "#1"
+					"uv": [16, 16, 0, 0],
+					"texture": "#top"
 				},
 				"down": {
-					"uv": [6.25, 0, 4.25, 2],
-					"texture": "#1"
+					"uv": [16, 0, 0, 16],
+					"texture": "#bottom"
 				}
 			}
 		},

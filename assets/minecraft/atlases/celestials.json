@@ -1,0 +1,8 @@
+{
+    "sources": [
+        {
+            "type": "minecraft:single",
+            "resource": "expansion:effect/solar_system"
+        }
+    ]
+}

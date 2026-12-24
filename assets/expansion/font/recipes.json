@@ -951,6 +951,15 @@
       "chars": [
         "\uff68"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/vehicle_modules.png",
+      "ascent": 8,
+      "height": 58,
+      "chars": [
+        "\ue180\ue181\ue183\ue18c\ue18d\ue18e\ue18f\ue190\ue187\ue189\ue196\ue19a"
+      ]
     }
   ]
 }

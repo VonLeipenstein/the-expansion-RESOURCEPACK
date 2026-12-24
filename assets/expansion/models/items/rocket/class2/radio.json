@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "expansion:items/rocket/class2/radio"
+	}
+}

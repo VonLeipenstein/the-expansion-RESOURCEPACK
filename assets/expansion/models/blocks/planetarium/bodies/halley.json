@@ -1,0 +1,38 @@
+{
+    "textures": {
+        "body": "expansion:blocks/planetarium/bodies/halley",
+        "particle": "expansion:blocks/planetarium/bodies/halley"
+    },
+    "elements": [
+        {
+            "from": [6, 2, 6],
+            "to": [10, 6, 10],
+            "faces": {
+                "north": {"uv": [0, 8, 4, 12], "texture": "#body"},
+                "south": {"uv": [0, 8, 4, 12], "texture": "#body"},
+                "west": {"uv": [0, 8, 4, 12], "texture": "#body"},
+                "east": {"uv": [0, 8, 4, 12], "texture": "#body"},
+                "up": {"uv": [0, 8, 4, 12], "texture": "#body"},
+                "down": {"uv": [0, 8, 4, 12], "texture": "#body"}
+            }
+        },
+        {
+            "from": [8, -1, -16],
+            "to": [8, 9, 7],
+            "shade": false,
+            "faces": {
+                "east": {"uv": [0, 0, 12, 8], "texture": "#body"},
+                "west": {"uv": [12, 0, 0, 8], "texture": "#body"}
+            }
+        },
+        {
+            "from": [3, 4, -16],
+            "to": [13, 4, 7],
+            "shade": false,
+            "faces": {
+                "up": {"uv": [0, 0, 12, 8], "rotation": 270, "texture": "#body"},
+                "down": {"uv": [0, 0, 12, 8], "rotation": 90, "texture": "#body"}
+            }
+        }
+    ]
+}

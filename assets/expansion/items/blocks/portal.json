@@ -1,20 +1,802 @@
 {
-    "model": {
-      "type": "minecraft:select",
-      "property": "minecraft:custom_model_data",
-      "index": 0,
-      "cases": [
-        {
-          "when": "gateway",
-          "model": {
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "gateway",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "index": 0,
+          "entries": [
+            {
+              "threshold": 1,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_01"
+              }
+            },
+            {
+              "threshold": 2,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_02"
+              }
+            },
+            {
+              "threshold": 3,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_03"
+              }
+            },
+            {
+              "threshold": 4,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_04"
+              }
+            },
+            {
+              "threshold": 5,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_05"
+              }
+            },
+            {
+              "threshold": 6,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_06"
+              }
+            },
+            {
+              "threshold": 7,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_07"
+              }
+            },
+            {
+              "threshold": 8,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_08"
+              }
+            },
+            {
+              "threshold": 9,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_09"
+              }
+            },
+            {
+              "threshold": 10,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_10"
+              }
+            },
+            {
+              "threshold": 11,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_11"
+              }
+            },
+            {
+              "threshold": 12,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_12"
+              }
+            },
+            {
+              "threshold": 13,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_13"
+              }
+            },
+            {
+              "threshold": 14,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_14"
+              }
+            },
+            {
+              "threshold": 15,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_15"
+              }
+            },
+            {
+              "threshold": 16,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_16"
+              }
+            },
+            {
+              "threshold": 17,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_17"
+              }
+            },
+            {
+              "threshold": 18,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_18"
+              }
+            },
+            {
+              "threshold": 19,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_19"
+              }
+            },
+            {
+              "threshold": 20,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_20"
+              }
+            },
+            {
+              "threshold": 21,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_21"
+              }
+            },
+            {
+              "threshold": 22,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_22"
+              }
+            },
+            {
+              "threshold": 23,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_23"
+              }
+            },
+            {
+              "threshold": 24,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_24"
+              }
+            },
+            {
+              "threshold": 25,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_25"
+              }
+            },
+            {
+              "threshold": 26,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_26"
+              }
+            },
+            {
+              "threshold": 27,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/open_27"
+              }
+            },
+            {
+              "threshold": 28,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/open_28"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 29,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/open_29"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 30,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/open_30"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 31,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/open_31"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 32,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/open_32"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 33,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/open_33"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 34,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/open_34"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 35,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/open_35"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 36,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/open_36"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 37,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/close_01"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 38,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/close_02"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 39,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/close_03"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 40,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/portal_portal"
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "expansion:blocks/portal/transition/close_04"
+                  }
+                ]
+              }
+            },
+            {
+              "threshold": 41,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_05"
+              }
+            },
+            {
+              "threshold": 42,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_06"
+              }
+            },
+            {
+              "threshold": 43,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_07"
+              }
+            },
+            {
+              "threshold": 44,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_08"
+              }
+            },
+            {
+              "threshold": 45,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_09"
+              }
+            },
+            {
+              "threshold": 46,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_10"
+              }
+            },
+            {
+              "threshold": 47,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_11"
+              }
+            },
+            {
+              "threshold": 48,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_12"
+              }
+            },
+            {
+              "threshold": 49,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_13"
+              }
+            },
+            {
+              "threshold": 50,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_14"
+              }
+            },
+            {
+              "threshold": 51,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_15"
+              }
+            },
+            {
+              "threshold": 52,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_16"
+              }
+            },
+            {
+              "threshold": 53,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_17"
+              }
+            },
+            {
+              "threshold": 54,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_18"
+              }
+            },
+            {
+              "threshold": 55,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_19"
+              }
+            },
+            {
+              "threshold": 56,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_20"
+              }
+            },
+            {
+              "threshold": 57,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_21"
+              }
+            },
+            {
+              "threshold": 58,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_22"
+              }
+            },
+            {
+              "threshold": 59,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_23"
+              }
+            },
+            {
+              "threshold": 60,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/close_24"
+              }
+            },
+            {
+              "threshold": 101,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_01"
+              }
+            },
+            {
+              "threshold": 102,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_02"
+              }
+            },
+            {
+              "threshold": 103,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_03"
+              }
+            },
+            {
+              "threshold": 104,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_04"
+              }
+            },
+            {
+              "threshold": 105,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_05"
+              }
+            },
+            {
+              "threshold": 106,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_06"
+              }
+            },
+            {
+              "threshold": 107,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_07"
+              }
+            },
+            {
+              "threshold": 108,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_08"
+              }
+            },
+            {
+              "threshold": 109,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_09"
+              }
+            },
+            {
+              "threshold": 110,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_10"
+              }
+            },
+            {
+              "threshold": 111,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_11"
+              }
+            },
+            {
+              "threshold": 112,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_12"
+              }
+            },
+            {
+              "threshold": 113,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_13"
+              }
+            },
+            {
+              "threshold": 114,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_14"
+              }
+            },
+            {
+              "threshold": 115,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_15"
+              }
+            },
+            {
+              "threshold": 116,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_16"
+              }
+            },
+            {
+              "threshold": 117,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_17"
+              }
+            },
+            {
+              "threshold": 118,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_18"
+              }
+            },
+            {
+              "threshold": 119,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_19"
+              }
+            },
+            {
+              "threshold": 120,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_20"
+              }
+            },
+            {
+              "threshold": 121,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_21"
+              }
+            },
+            {
+              "threshold": 122,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_22"
+              }
+            },
+            {
+              "threshold": 123,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_23"
+              }
+            },
+            {
+              "threshold": 124,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_24"
+              }
+            },
+            {
+              "threshold": 125,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_25"
+              }
+            },
+            {
+              "threshold": 126,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_26"
+              }
+            },
+            {
+              "threshold": 127,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_27"
+              }
+            },
+            {
+              "threshold": 128,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_28"
+              }
+            },
+            {
+              "threshold": 129,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_29"
+              }
+            },
+            {
+              "threshold": 130,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_30"
+              }
+            },
+            {
+              "threshold": 131,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_31"
+              }
+            },
+            {
+              "threshold": 132,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_32"
+              }
+            },
+            {
+              "threshold": 133,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_33"
+              }
+            },
+            {
+              "threshold": 134,
+              "model": {
+                "type": "minecraft:model",
+                "model": "expansion:blocks/portal/transition/no_match_34"
+              }
+            }
+          ],
+          "fallback": {
             "type": "minecraft:model",
             "model": "expansion:blocks/portal/portal_portal"
           }
         }
-      ],
-      "fallback": {
-        "type": "minecraft:model",
-        "model": "expansion:blocks/portal/portal_setup"
       }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "expansion:blocks/portal/portal_setup"
     }
   }
+}

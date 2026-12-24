@@ -1,0 +1,6 @@
+{
+    "parent": "expansion:blocks/planetarium/bodies/sphere",
+    "textures": {
+        "body": "expansion:blocks/planetarium/bodies/titania"
+    }
+}

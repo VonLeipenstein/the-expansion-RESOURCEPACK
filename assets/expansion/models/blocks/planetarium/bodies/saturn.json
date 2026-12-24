@@ -1,0 +1,32 @@
+{
+    "textures": {
+        "body": "expansion:blocks/planetarium/bodies/saturn",
+        "ring": "expansion:blocks/planetarium/bodies/saturn_ring",
+        "particle": "expansion:blocks/planetarium/bodies/saturn"
+    },
+    "elements": [
+        {
+            "from": [4, 0, 4],
+            "to": [12, 8, 12],
+            "rotation": {"origin": [8, 4, 8], "axis": "z", "angle": 22.5},
+            "faces": {
+                "north": {"uv": [0.0, 0.0, 4.0, 4.0], "texture": "#body"},
+                "south": {"uv": [4.0, 0.0, 8.0, 4.0], "texture": "#body"},
+                "west": {"uv": [8.0, 0.0, 12.0, 4.0], "texture": "#body"},
+                "east": {"uv": [12.0, 0.0, 16.0, 4.0], "texture": "#body"},
+                "up": {"uv": [0.0, 4.0, 4.0, 8.0], "texture": "#body"},
+                "down": {"uv": [4.0, 4.0, 8.0, 8.0], "texture": "#body"}
+            }
+        },
+        {
+            "from": [-1, 4, -1],
+            "to": [17, 4, 17],
+            "rotation": {"origin": [8, 4, 8], "axis": "z", "angle": 22.5},
+            "shade": false,
+            "faces": {
+                "up": {"uv": [0, 0, 16, 16], "texture": "#ring"},
+                "down": {"uv": [0, 16, 16, 0], "texture": "#ring"}
+            }
+        }
+    ]
+}

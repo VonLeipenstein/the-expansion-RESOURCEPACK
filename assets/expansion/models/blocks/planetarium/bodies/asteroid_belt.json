@@ -1,0 +1,35 @@
+{
+    "textures": {
+        "ring": "expansion:blocks/planetarium/bodies/asteroid_belt",
+        "particle": "expansion:blocks/planetarium/bodies/asteroid_belt"
+    },
+    "elements": [
+        {
+            "from": [-16, 3.55, -16],
+            "to": [32, 3.55, 32],
+            "shade": false,
+            "faces": {
+                "up": {"uv": [0, 0, 16, 16], "rotation": 0, "texture": "#ring"},
+                "down": {"uv": [0, 0, 16, 16], "rotation": 0, "texture": "#ring"}
+            }
+        },
+        {
+            "from": [-16, 4, -16],
+            "to": [32, 4, 32],
+            "shade": false,
+            "faces": {
+                "up": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#ring"},
+                "down": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#ring"}
+            }
+        },
+        {
+            "from": [-16, 4.45, -16],
+            "to": [32, 4.45, 32],
+            "shade": false,
+            "faces": {
+                "up": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#ring"},
+                "down": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#ring"}
+            }
+        }
+    ]
+}

@@ -218,7 +218,7 @@
       "type": "bitmap",
       "file": "expansion:items/cryoblaster/icon.png",
       "ascent": 7,
-      "height": 21,
+      "height": 16,
       "chars": [
         "\uff17"
       ]
@@ -347,24 +347,6 @@
       "height": 16,
       "chars": [
         "\uff25"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "expansion:items/modules/vehicle/fuel1.png",
-      "ascent": 7,
-      "height": 16,
-      "chars": [
-        "\uff26"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "expansion:items/modules/vehicle/speed1.png",
-      "ascent": 7,
-      "height": 16,
-      "chars": [
-        "\uff27"
       ]
     },
     {
@@ -833,6 +815,15 @@
       "height": 16,
       "chars": [
         "\uff5b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/vehicle_modules.png",
+      "ascent": 7,
+      "height": 16,
+      "chars": [
+        "\ue100\ue101\ue102\ue103\ue104\ue105\ue106\ue107\ue108\uff27\ue10a\ue10b\uff26\ue10d\ue10e\ue10f\ue110\ue111\ue112\ue113\ue114\ue115\ue116\ue117\ue118\uff5c\ue11a\ue11b\ue11c\ue11d\ue11e"
       ]
     }
   ]

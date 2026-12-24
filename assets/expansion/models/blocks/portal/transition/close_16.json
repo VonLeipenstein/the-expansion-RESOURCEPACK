@@ -1,0 +1,40 @@
+{
+	"textures": {
+		"0": "expansion:blocks/portal/portal_transition",
+		"particle": "expansion:blocks/portal/portal_transition"
+	},
+	"elements": [
+		{
+			"from": [
+				-8,
+				-6.9325,
+				7.97
+			],
+			"to": [
+				24,
+				25.0675,
+				8.03
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						6,
+						12,
+						8,
+						14
+					],
+					"texture": "#0"
+				},
+				"south": {
+					"uv": [
+						6,
+						12,
+						8,
+						14
+					],
+					"texture": "#0"
+				}
+			}
+		}
+	]
+}

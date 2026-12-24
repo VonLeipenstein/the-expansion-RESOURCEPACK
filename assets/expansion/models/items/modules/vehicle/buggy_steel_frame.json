@@ -1,0 +1,7 @@
+{
+	"parent": "expansion:items/modules/vehicle/spaceship_mod",
+	"textures": {
+		"0": "expansion:items/modules/vehicle/buggy_steel_frame",
+		"particle": "expansion:items/modules/vehicle/buggy_steel_frame"
+	}
+}

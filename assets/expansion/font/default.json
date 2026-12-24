@@ -249,7 +249,7 @@
             "type": "bitmap",
             "file": "expansion:items/cryoblaster/icon.png",
 			"ascent": 8,
-			"height": 21.3,
+			"height": 16,
 			"chars": ["\uff37"]
 		},
 		{

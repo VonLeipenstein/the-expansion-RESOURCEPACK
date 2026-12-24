@@ -1,114 +1,385 @@
 {
-    "model": {
-      "type": "minecraft:select",
-      "property": "minecraft:custom_model_data",
-      "cases": [
-        {
-          "when": "blaster",
-          "model": {
-            "type": "minecraft:range_dispatch",
-            "property": "minecraft:custom_model_data",
-            "entries": [
-              {
-                "threshold": 1,
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "expansion:items/modules/vehicle/blaster1"
-                }
-              },
-              {
-                "threshold": 2,
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "expansion:items/modules/vehicle/blaster2"
-                }
-              },
-              {
-                "threshold": 3,
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "expansion:items/modules/vehicle/blaster3"
-                }
-              }
-            ],
-            "fallback": {
-              "type": "minecraft:model",
-              "model": "expansion:items/modules/vehicle/blaster1"
-            }
-          }
-        },
-                {
-          "when": "fuel",
-          "model": {
-            "type": "minecraft:range_dispatch",
-            "property": "minecraft:custom_model_data",
-            "entries": [
-              {
-                "threshold": 1,
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "expansion:items/modules/vehicle/fuel1"
-                }
-              },
-              {
-                "threshold": 2,
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "expansion:items/modules/vehicle/fuel2"
-                }
-              },
-              {
-                "threshold": 3,
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "expansion:items/modules/vehicle/fuel3"
-                }
-              }
-            ],
-            "fallback": {
-              "type": "minecraft:model",
-              "model": "expansion:items/modules/vehicle/fuel1"
-            }
-          }
-        },
-        {
-          "when": "speed",
-          "model": {
-            "type": "minecraft:range_dispatch",
-            "property": "minecraft:custom_model_data",
-            "entries": [
-              {
-                "threshold": 1,
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "expansion:items/modules/vehicle/speed1"
-                }
-              },
-              {
-                "threshold": 2,
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "expansion:items/modules/vehicle/speed2"
-                }
-              },
-              {
-                "threshold": 3,
-                "model": {
-                  "type": "minecraft:model",
-                  "model": "expansion:items/modules/vehicle/speed3"
-                }
-              }
-            ],
-            "fallback": {
-              "type": "minecraft:model",
-              "model": "expansion:items/modules/vehicle/speed1"
-            }
-          }
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "buggy_redline",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_nebulanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/redline"}
+          ]
         }
-      ],
-      "fallback": {
-        "type": "minecraft:model",
-        "model": "expansion:items/modules/vehicle/blaster1"
+      },
+      {
+        "when": "buggy_pulse",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/pulse"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_governor",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/governor"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_studs",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/studs"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_tailwind",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/tailwind"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_rack",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/rack"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_anchor",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/anchor"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_bogie",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/bogie"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_afterburner",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_nebulanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/afterburner"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_hopper",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/hopper"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_lockdown",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_nebulanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/lockdown"}
+          ]
+        }
+      },
+      {
+        "when": "buggy_ram",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/buggy/ram"}
+          ]
+        }
+      },
+      {
+        "when": "ship_interceptor",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_nebulanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/interceptor"}
+          ]
+        }
+      },
+      {
+        "when": "ship_pulse",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/pulse"}
+          ]
+        }
+      },
+      {
+        "when": "ship_cruise",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/cruise"}
+          ]
+        }
+      },
+      {
+        "when": "ship_gyro",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/gyro"}
+          ]
+        }
+      },
+      {
+        "when": "ship_vector",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/vector"}
+          ]
+        }
+      },
+      {
+        "when": "ship_glider",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/glider"}
+          ]
+        }
+      },
+      {
+        "when": "ship_boost",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/boost"}
+          ]
+        }
+      },
+      {
+        "when": "ship_brake",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/brake"}
+          ]
+        }
+      },
+      {
+        "when": "ship_scanner",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/scanner"}
+          ]
+        }
+      },
+      {
+        "when": "ship_hyperdrive",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_nebulanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/hyperdrive"}
+          ]
+        }
+      },
+      {
+        "when": "ship_cruise_hyperdrive",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_nebulanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/cruise_hyperdrive"}
+          ]
+        }
+      },
+      {
+        "when": "ship_digging",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/digging"}
+          ]
+        }
+      },
+      {
+        "when": "ship_gatling",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/gatling"}
+          ]
+        }
+      },
+      {
+        "when": "ship_lance",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_nebulanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/lance"}
+          ]
+        }
+      },
+      {
+        "when": "ship_scatter",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/scatter"}
+          ]
+        }
+      },
+      {
+        "when": "ship_aegis",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/aegis"}
+          ]
+        }
+      },
+      {
+        "when": "ship_capacitor",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_nebulanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/capacitor"}
+          ]
+        }
+      },
+      {
+        "when": "ship_flux",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/flux"}
+          ]
+        }
+      },
+      {
+        "when": "ship_phoenix",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_nebulanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/phoenix"}
+          ]
+        }
+      },
+      {
+        "when": "blaster",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "entries": [
+            {
+              "threshold": 1,
+              "model": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/blaster1"}
+            },
+            {
+              "threshold": 2,
+              "model": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/blaster2"}
+            },
+            {
+              "threshold": 3,
+              "model": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/blaster3"}
+            }
+          ],
+          "fallback": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/blaster1"}
+        }
+      },
+      {
+        "when": "fuel",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "entries": [
+            {
+              "threshold": 1,
+              "model": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/fuel1"}
+            },
+            {
+              "threshold": 2,
+              "model": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/fuel2"}
+            },
+            {
+              "threshold": 3,
+              "model": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/fuel3"}
+            }
+          ],
+          "fallback": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/fuel1"}
+        }
+      },
+      {
+        "when": "speed",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:custom_model_data",
+          "entries": [
+            {
+              "threshold": 1,
+              "model": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/speed1"}
+            },
+            {
+              "threshold": 2,
+              "model": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/speed2"}
+            },
+            {
+              "threshold": 3,
+              "model": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/speed3"}
+            }
+          ],
+          "fallback": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/speed1"}
+        }
       }
-    }
+    ],
+    "fallback": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/blaster1"}
   }
+}

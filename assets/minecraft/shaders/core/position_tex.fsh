@@ -1,34 +1,51 @@
 #version 330
-#moj_import <minecraft:fog.glsl>
 #moj_import <minecraft:dynamictransforms.glsl>
+#moj_import <minecraft:globals.glsl>
 
-#moj_import <expansion:shift_texture.glsl>
+#moj_import <expansion:celestial_effects.glsl>
+#moj_import <minecraft:fog.glsl>
+#moj_import <expansion:compare_float.glsl>
+#moj_import <expansion:get_dimension.glsl>
+#moj_import <expansion:space_sky.glsl>
+#moj_import <expansion:planets.glsl>
+#moj_import <expansion:space_view.glsl>
 
 in vec2 texCoord0;
-flat in int isCelestial;
-flat in float textureShift;
-flat in float frames;
-flat in float textureHeight;
-flat in vec2 atlasSize;
+in vec2 framePos;
+flat in ivec2 frameOrigin;
+flat in int frameSize;
+flat in int effect;
+in vec3 direction;
+flat in int drawsSpace;
 
 uniform sampler2D Sampler0;
 
 out vec4 fragColor;
 
 void main() {
-    vec4 color = texture(Sampler0, texCoord0);
+    vec4 color;
 
-    if (isCelestial == 1)
-    {
-        // scale the uv to pixel coordinates
-        vec2 uv = texCoord0 * atlasSize;
+    if (drawsSpace == 1) {
+        vec3 dir = normalize(direction);
+        float pixelAngle = length(dFdy(direction)) / length(direction);
+        fragColor = signSky(spaceView(Sampler0, frameOrigin, dir, pixelAngle, GameTime) * ColorModulator.a);
+        return;
+    }
 
-        // calculate the warped and shifted UV
-        uv = shiftTextureUV(uv, textureHeight, frames, textureShift);
+    if (frameSize > 0) {
+        // read the exact pixel, so neighbouring frames and textures can't bleed in
+        ivec2 pixel = clamp(ivec2(floor(framePos)), ivec2(0), ivec2(frameSize - 1));
+        color = texelFetch(Sampler0, frameOrigin + pixel, 0);
 
-        // normalize the uv
-        color = texture(Sampler0, uv / atlasSize);
-    } 
+        // the effects work per pixel of the texture to stay in style
+        vec2 fromCenter = (vec2(pixel) + 0.5) / float(frameSize) * 2.0 - 1.0;
+        color.rgb *= celestialEffect(effect, fromCenter, color.rgb, GameTime);
+    } else {
+        color = texture(Sampler0, texCoord0);
+    }
 
+    if (color.a == 0.0) {
+        discard;
+    }
     fragColor = color * ColorModulator;
 }
