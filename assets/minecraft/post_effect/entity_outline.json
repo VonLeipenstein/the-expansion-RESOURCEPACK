@@ -24,8 +24,8 @@
                 {
                     "sampler_name": "Planets",
                     "location": "expansion:solar_system",
-                    "width": 384,
-                    "height": 272,
+                    "width": 768,
+                    "height": 336,
                     "bilinear": false
                 }
             ],

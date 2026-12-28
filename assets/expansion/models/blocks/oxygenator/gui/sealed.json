@@ -1,0 +1,7 @@
+{
+  "parent": "expansion:blocks/gui_overlay/slot_13",
+  "textures": {
+    "0": "expansion:blocks/oxygenator/gui/sealed",
+    "particle": "expansion:blocks/oxygenator/gui/sealed"
+  }
+}

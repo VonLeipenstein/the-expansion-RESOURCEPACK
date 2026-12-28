@@ -1,0 +1,7 @@
+{
+  "parent": "expansion:blocks/gui_overlay/slot_13",
+  "textures": {
+    "0": "expansion:blocks/infuser/gui/infusing",
+    "particle": "expansion:blocks/infuser/gui/infusing"
+  }
+}

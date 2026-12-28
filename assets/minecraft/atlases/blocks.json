@@ -44,6 +44,11 @@
 			"type": "directory",
 			"source": "mobs",
 			"prefix": "mobs/"
+		},
+		{
+			"type": "directory",
+			"source": "vfx",
+			"prefix": "vfx/"
 		}
 	]
 }

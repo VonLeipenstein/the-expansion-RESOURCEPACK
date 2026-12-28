@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "expansion:font/cockpit/shield.png",
+      "ascent": 5,
+      "height": 8,
+      "chars": [
+        "0123456789"
+      ]
+    }
+  ]
+}

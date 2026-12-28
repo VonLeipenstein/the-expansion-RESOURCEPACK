@@ -33,7 +33,7 @@ Celestial getSun(int dimension) {
         case DIM_EUROPA:    return Celestial(SUN_JUPITER,    1.43, -21.4, 0.0, FX_NONE);
         case DIM_VENUS:     return Celestial(SUN_SUN,        2.0,    0.0, 0.0, FX_SUN);
         case DIM_MARS:      return Celestial(SUN_SUN,        0.7,    0.0, 0.0, FX_SUN);
-        case DIM_STORAGE:   return Celestial(SUN_BLACK_HOLE, 2.6,    0.0, 0.0, FX_BLACK_HOLE);
+        case DIM_STORAGE:   return Celestial(HIDDEN,         1.0,    0.0, 0.0, FX_NONE);
         default:            return Celestial(SUN_SUN,        1.0,    0.0, 0.0, FX_SUN);
     }
 }

@@ -6,9 +6,12 @@
 #moj_import <expansion:compare_float.glsl>
 #moj_import <expansion:get_dimension.glsl>
 #moj_import <expansion:space_sky.glsl>
+#moj_import <expansion:pocket_space.glsl>
+#moj_import <expansion:view_message.glsl>
 
 in vec3 direction;
 flat in int dimension;
+flat in vec4 things[THINGS];
 
 out vec4 fragColor;
 
@@ -19,6 +22,11 @@ void main() {
     }
 
     vec3 dir = normalize(direction);
+    if (dimension == DIM_STORAGE) {
+        fragColor = signSky(pocketSpaceSky(things, dir, GameTime) * ColorModulator.a);
+        return;
+    }
+
     // the star brightness of the dimension, it goes down to 0 while it rains
     float brightness = ColorModulator.a;
     if (dimension == DIM_VENUS) brightness = min(brightness / 0.3, 1.0); // Venus has a star brightness of 0.3

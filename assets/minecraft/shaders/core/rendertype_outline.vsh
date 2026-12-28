@@ -11,7 +11,7 @@ in vec2 UV0;
 
 out vec4 vertexColor;
 out vec2 texCoord0;
-flat out int isMessage;
+flat out int world; // of the message, 0 for a normal outline
 flat out mat3 view; // direction in the middle of the screen, and the change to its right and top edge
 flat out vec2 depthScale; // 1 / distance is x for a depth of 1, and y higher for a depth of 0. Scaled to fit in the message
 
@@ -25,12 +25,11 @@ void main() {
 
     vertexColor = Color;
     texCoord0 = UV0;
-    isMessage = 0;
+    world = colorToWorld(Color.rgb);
     view = mat3(0.0);
     depthScale = vec2(0.0);
 
-    if (isMarker(Color.rgb)) {
-        isMessage = 1;
+    if (world != 0) {
         int id = gl_VertexID & 3;
         vec2 corner = vec2(id == 1 || id == 2 ? MESSAGE_PIXELS : 0, id > 1 ? 1 : 0);
         gl_Position = vec4(corner / ScreenSize * 2.0 - 1.0, 0.0, 1.0);

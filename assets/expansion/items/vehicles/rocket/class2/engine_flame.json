@@ -1,0 +1,19 @@
+{
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "entries": [
+   {
+    "threshold": 2,
+    "model": {
+     "type": "minecraft:model",
+     "model": "expansion:vehicles/rocket/class2/engine_flame/engine_lacrymae"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "expansion:vehicles/rocket/class2/engine_flame/engine_hydrogen"
+  }
+ }
+}

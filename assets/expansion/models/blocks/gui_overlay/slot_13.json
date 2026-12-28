@@ -1,0 +1,91 @@
+{
+  "gui_light": "front",
+  "elements": [
+    {
+      "from": [
+        -16,
+        -5.0909,
+        16
+      ],
+      "to": [
+        32,
+        21.0909,
+        16
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "firstperson_lefthand": {
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ground": {
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "head": {
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "gui": {
+      "translation": [
+        0,
+        -4,
+        0
+      ],
+      "scale": [
+        3.6666666666666665,
+        3.6666666666666665,
+        3.6666666666666665
+      ]
+    }
+  }
+}

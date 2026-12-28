@@ -5,6 +5,7 @@
 	"textures": {
 		"2": "expansion:blocks/extractor/parts",
 		"block": "expansion:blocks/extractor/block",
+		"back": "expansion:blocks/extractor/back",
 		"side": "expansion:blocks/extractor/side",
 		"top": "expansion:blocks/extractor/top",
 		"bottom": "expansion:blocks/machine_bottom",
@@ -389,6 +390,7 @@
 			}
 		},
 		{
+			"light_emission": 8,
 			"from": [11.499, 21.75503, 7],
 			"to": [13.999, 23.75503, 9],
 			"rotation": {"angle": 0, "axis": "x", "origin": [8, 22.75503, 8]},
@@ -402,6 +404,7 @@
 			}
 		},
 		{
+			"light_emission": 8,
 			"from": [2.001, 21.75503, 7],
 			"to": [4.501, 23.75503, 9],
 			"rotation": {"angle": 0, "axis": "x", "origin": [8, 22.75503, 8]},
@@ -415,6 +418,7 @@
 			}
 		},
 		{
+			"light_emission": 8,
 			"from": [7, 16.75602, 7],
 			"to": [9, 19.25603, 9],
 			"rotation": {"angle": 0, "axis": "x", "origin": [8, 22.75503, 8]},
@@ -428,6 +432,7 @@
 			}
 		},
 		{
+			"light_emission": 8,
 			"from": [7, 26.24398, 7],
 			"to": [9, 29.76398, 9],
 			"rotation": {"angle": 0, "axis": "x", "origin": [8, 22.74498, 8]},
@@ -441,6 +446,7 @@
 			}
 		},
 		{
+			"light_emission": 8,
 			"from": [7, 21.75503, 11.499],
 			"to": [9, 23.75503, 13.999],
 			"rotation": {"angle": 0, "axis": "x", "origin": [8, 22.75503, 8]},
@@ -811,7 +817,7 @@
 			"faces": {
 				"north": {"uv": [0, 0, 16, 16], "texture": "#block"},
 				"east": {"uv": [0, 0, 16, 16], "texture": "#side"},
-				"south": {"uv": [0, 0, 16, 16], "texture": "#block"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#back"},
 				"west": {"uv": [0, 0, 16, 16], "texture": "#side"},
 				"up": {"uv": [16, 16, 0, 0], "texture": "#top"},
 				"down": {"uv": [16, 0, 0, 16], "texture": "#bottom"}

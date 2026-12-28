@@ -960,6 +960,33 @@
       "chars": [
         "\ue180\ue181\ue183\ue18c\ue18d\ue18e\ue18f\ue190\ue187\ue189\ue196\ue19a"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/class1_radio.png",
+      "ascent": 8,
+      "height": 77,
+      "chars": [
+        "\uff69"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/class2_radio.png",
+      "ascent": 8,
+      "height": 77,
+      "chars": [
+        "\uff6a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:pictures/recipes/rocket_remote.png",
+      "ascent": 8,
+      "height": 77,
+      "chars": [
+        "\uff6b"
+      ]
     }
   ]
 }

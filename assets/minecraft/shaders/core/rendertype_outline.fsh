@@ -7,17 +7,17 @@ uniform sampler2D Sampler0;
 
 in vec4 vertexColor;
 in vec2 texCoord0;
-flat in int isMessage;
+flat in int world;
 flat in mat3 view;
 flat in vec2 depthScale;
 
 out vec4 fragColor;
 
 void main() {
-    if (isMessage == 1) {
+    if (world != 0) {
         int pixel = int(gl_FragCoord.x) - 1;
         float number = pixel < 9 ? view[clamp(pixel / 3, 0, 2)][max(pixel, 0) % 3] : depthScale[min(pixel - 9, 1)];
-        fragColor = vec4(pixel < 0 ? MARKER_COLOR : numberToColor(number), MESSAGE_ALPHA);
+        fragColor = vec4(pixel < 0 ? worldToColor(world) : numberToColor(number), MESSAGE_ALPHA);
         return;
     }
 

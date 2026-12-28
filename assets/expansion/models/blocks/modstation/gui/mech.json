@@ -1,13 +1,7 @@
 {
-	"parent": "expansion:blocks/gui_parent",
-	"textures": {
-		"0": "expansion:blocks/modstation/gui_mech",
-		"particle": "expansion:blocks/modstation/gui_mech"
-	},
-	"display": {
-		"gui": {
-			"translation": [18, 29, 0],
-			"scale": [3.66, 3.66, 3.66]
-		}
-	}
+  "parent": "expansion:blocks/gui_overlay/slot_13",
+  "textures": {
+    "0": "expansion:blocks/modstation/gui/mech",
+    "particle": "expansion:blocks/modstation/gui/mech"
+  }
 }

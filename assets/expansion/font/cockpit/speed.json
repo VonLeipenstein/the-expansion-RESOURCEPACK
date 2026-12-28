@@ -1,0 +1,39 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue000": 1,
+        "\ue001": -18,
+        "\ue002": 29
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/cockpit/speed.png",
+      "ascent": 5,
+      "height": 7,
+      "chars": [
+        "0123456789"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/cockpit/unit.png",
+      "ascent": -9,
+      "height": 5,
+      "chars": [
+        "\ue010"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/cockpit/warning.png",
+      "ascent": 3,
+      "height": 12,
+      "chars": [
+        "\ue011"
+      ]
+    }
+  ]
+}

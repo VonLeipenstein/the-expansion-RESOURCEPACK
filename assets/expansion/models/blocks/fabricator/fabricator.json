@@ -21,6 +21,7 @@
 			}
 		},
 		{
+			"light_emission": 5,
 			"from": [1, 14, 1],
 			"to": [15, 15, 15],
 			"rotation": {"angle": 0, "axis": "y", "origin": [8, -2, 8]},

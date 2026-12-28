@@ -1,0 +1,101 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue000": -8,
+        "\ue001": -166
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/fabricator.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue010"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/assembler.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue011"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/arc_furnace.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue012"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/infuser.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue013"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/extractor.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue014"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/voltameter.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue015"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/enhancer.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue016"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/modstation.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue017"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/oxygenator.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue018"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "expansion:font/stations/terraformer.png",
+      "ascent": 13,
+      "height": 84,
+      "chars": [
+        "\ue019"
+      ]
+    }
+  ]
+}

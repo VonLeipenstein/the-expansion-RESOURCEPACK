@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "expansion:font/cockpit/hull.png",
+      "ascent": 4,
+      "height": 8,
+      "chars": [
+        "0123456789"
+      ]
+    }
+  ]
+}

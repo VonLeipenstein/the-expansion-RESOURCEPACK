@@ -136,8 +136,8 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/modstation/icon.png",
-      "ascent": 7,
-      "height": 21.3,
+      "ascent": 28,
+      "height": 42.7,
       "chars": [
         "\uff0e"
       ]
@@ -172,8 +172,8 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/voltameter/icon.png",
-      "ascent": 7,
-      "height": 21.3,
+      "ascent": 28,
+      "height": 42.7,
       "chars": [
         "\uff12"
       ]
@@ -181,8 +181,8 @@
     {
       "type": "bitmap",
       "file": "expansion:blocks/infuser/icon.png",
-      "ascent": 10,
-      "height": 21.3,
+      "ascent": 28,
+      "height": 42.7,
       "chars": [
         "\uff13"
       ]

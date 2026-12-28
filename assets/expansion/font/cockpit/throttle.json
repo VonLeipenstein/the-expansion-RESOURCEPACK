@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "expansion:font/cockpit/throttle.png",
+      "ascent": -3,
+      "height": 5,
+      "chars": [
+        "0123456789"
+      ]
+    }
+  ]
+}

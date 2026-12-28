@@ -1,0 +1,7 @@
+{
+ "parent": "expansion:vfx/arc/7/0",
+ "textures": {
+  "0": "expansion:vfx/light_3",
+  "particle": "expansion:vfx/light_3"
+ }
+}

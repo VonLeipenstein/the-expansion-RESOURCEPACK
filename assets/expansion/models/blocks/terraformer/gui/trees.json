@@ -1,0 +1,7 @@
+{
+  "parent": "expansion:blocks/gui_overlay/slot_10",
+  "textures": {
+    "0": "expansion:blocks/terraformer/gui/trees",
+    "particle": "expansion:blocks/terraformer/gui/trees"
+  }
+}

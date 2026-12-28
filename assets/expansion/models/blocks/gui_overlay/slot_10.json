@@ -1,0 +1,17 @@
+{
+  "parent": "expansion:blocks/gui_overlay/slot_13",
+  "display": {
+    "gui": {
+      "translation": [
+        54,
+        -4,
+        0
+      ],
+      "scale": [
+        3.6666666666666665,
+        3.6666666666666665,
+        3.6666666666666665
+      ]
+    }
+  }
+}

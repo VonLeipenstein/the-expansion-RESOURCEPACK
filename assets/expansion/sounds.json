@@ -1,4 +1,10 @@
 { 
+    "pocket_space.ambient": {
+        "category": "ambient",
+        "sounds": [
+            {"name": "minecraft:ambient/nether/soulsand_valley/ambience", "volume": 0.35, "pitch": 0.5, "stream": true}
+        ]
+    },
     "railgun.shoot": {
         "category": "player",
         "sounds": [

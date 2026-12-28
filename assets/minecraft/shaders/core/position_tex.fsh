@@ -8,6 +8,7 @@
 #moj_import <expansion:get_dimension.glsl>
 #moj_import <expansion:space_sky.glsl>
 #moj_import <expansion:planets.glsl>
+#moj_import <expansion:view_message.glsl>
 #moj_import <expansion:space_view.glsl>
 
 in vec2 texCoord0;
