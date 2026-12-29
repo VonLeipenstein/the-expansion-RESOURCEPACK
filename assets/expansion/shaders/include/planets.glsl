@@ -195,11 +195,24 @@ vec3 pixelMiddle(vec3 spot, float size) {
     return p;
 }
 
-// the side that faces the sun is the brightest, the sides next to it get some light too, the others are dark but never black
-vec3 sunlight(vec3 place, vec3 normal) {
-    float day = max(dot(normal, normalize(PLACE[BODY_SUN] - place)) * 0.75 + 0.25, 0.0);
-    vec3 night = vec3(0.45, 0.48, 0.57) * (1.0 + 0.22 * normal.y + 0.12 * normal.z);
-    return night + vec3(0.57, 0.53, 0.41) * sqrt(day);
+// ---- day and night ----
+
+const vec3 DAYLIGHT = vec3(1.0, 0.99, 0.96);
+const vec3 NIGHTLIGHT = vec3(0.17, 0.18, 0.23); // dark but never black, so you can still see where you land
+// How round a planet is for the light. With 0 every side has one brightness, with 1 you can't see the edges between the sides.
+const float ROUNDNESS = 0.65;
+// the evening is between these two, as the cosine of the angle to the sun
+const float NIGHT_STARTS = -0.35;
+const float DAY_STARTS = 0.8;
+
+// 0 at night and 1 during the day, for something at this place that points in this direction of the world
+float daylight(vec3 place, vec3 direction) {
+    return smoothstep(NIGHT_STARTS, DAY_STARTS, dot(direction, normalize(PLACE[BODY_SUN] - place)));
+}
+
+// the sides differ a bit at night too, so it always looks like a cube
+vec3 sunlight(float day, vec3 normal) {
+    return mix(NIGHTLIGHT * (1.0 + 0.3 * normal.y + 0.15 * normal.z), DAYLIGHT, day);
 }
 
 // From far away the sun is only a bright white block. 0 is far away, 1 is close enough to see its surface.
@@ -229,7 +242,12 @@ vec3 bodyColor(sampler2D image, ivec2 origin, vec3 dir, Hit hit, float pixelAngl
         return min(mix(white, color, sunDetail()), 1.0);
     }
 
-    return min(color * sunlight(body == BODY_ROCK ? ASTEROIDS : PLACE[body], hit.normal), 1.0);
+    // rocks are small and turn around, so each of their sides has one brightness
+    if (body == BODY_ROCK) return min(color * sunlight(daylight(ASTEROIDS, hit.normal), hit.normal), 1.0);
+
+    // the night slowly begins on the sides next to the sunny side, every pixel of the art has one brightness
+    vec3 rounded = normalize(mix(hit.normal, normalize(pixelMiddle(hit.spot, float(art.z))), ROUNDNESS));
+    return min(color * sunlight(daylight(PLACE[body], rounded), hit.normal), 1.0);
 }
 
 // ---- light around the bodies ----
@@ -286,6 +304,7 @@ bool isInFront(int body, vec3 dir, Hit hit) {
 }
 
 // Glow of the sun and a thin layer of air around some planets, as far as it is in front of the hit.
+// The air is lit by the sun too, a little of it stays visible at night.
 vec3 glowAround(vec3 dir, Hit hit) {
     vec3 color = isInFront(BODY_SUN, dir, hit) ? sunGlow(dir) : vec3(0.0);
     vec3 middle;
@@ -300,7 +319,9 @@ vec3 glowAround(vec3 dir, Hit hit) {
         if (!isInFront(AIR[i], dir, hit) || !isClose(middle, dir, size * 1.95)) continue;
         float away = missedBy(middle, size, dir) / AIR_SIZE[i];
         if (away >= 1.0) continue;
-        color += AIR_COLOR[i] * floor((1.0 - away) * 3.0 + 1.0) / 3.0 * 0.62;
+        vec3 closest = dir * max(dot(middle, dir), 0.0) - middle; // where you look closest past the planet, seen from its middle
+        float light = mix(0.2, 1.0, daylight(PLACE[AIR[i]], normalize(closest)));
+        color += AIR_COLOR[i] * floor((1.0 - away) * 3.0 + 1.0) / 3.0 * 0.62 * light;
     }
     return color;
 }

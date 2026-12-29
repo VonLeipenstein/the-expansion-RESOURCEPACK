@@ -1,0 +1,122 @@
+{
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "expansion:vfx/beam/0",
+   "tints": [
+    {
+     "type": "minecraft:custom_model_data",
+     "index": 0,
+     "default": 16777215
+    },
+    {
+     "type": "minecraft:custom_model_data",
+     "index": 1,
+     "default": 16777215
+    },
+    {
+     "type": "minecraft:custom_model_data",
+     "index": 2,
+     "default": 16777215
+    },
+    {
+     "type": "minecraft:custom_model_data",
+     "index": 3,
+     "default": 16777215
+    }
+   ]
+  },
+  "entries": [
+   {
+    "threshold": 1,
+    "model": {
+     "type": "minecraft:model",
+     "model": "expansion:vfx/rail_line/1",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 4,
+       "default": 16777215
+      },
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 5,
+       "default": 16777215
+      },
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 6,
+       "default": 16777215
+      },
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 7,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "threshold": 2,
+    "model": {
+     "type": "minecraft:model",
+     "model": "expansion:vfx/rail_line/2",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 4,
+       "default": 16777215
+      },
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 5,
+       "default": 16777215
+      },
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 6,
+       "default": 16777215
+      },
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 7,
+       "default": 16777215
+      }
+     ]
+    }
+   },
+   {
+    "threshold": 3,
+    "model": {
+     "type": "minecraft:model",
+     "model": "expansion:vfx/rail_line/0",
+     "tints": [
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 4,
+       "default": 16777215
+      },
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 5,
+       "default": 16777215
+      },
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 6,
+       "default": 16777215
+      },
+      {
+       "type": "minecraft:custom_model_data",
+       "index": 7,
+       "default": 16777215
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

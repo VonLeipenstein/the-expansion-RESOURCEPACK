@@ -1,0 +1,42 @@
+{
+ "textures": {
+  "0": "expansion:vfx/ring_0",
+  "particle": "expansion:vfx/ring_0"
+ },
+ "elements": [
+  {
+   "from": [
+    -16,
+    -16,
+    8
+   ],
+   "to": [
+    32,
+    32,
+    8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    }
+   }
+  }
+ ]
+}

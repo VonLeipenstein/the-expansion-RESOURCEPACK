@@ -7,6 +7,7 @@
 #moj_import <expansion:compare_float.glsl>
 #moj_import <expansion:get_dimension.glsl>
 #moj_import <expansion:celestial_effects.glsl>
+#moj_import <expansion:europa_eclipse.glsl>
 #moj_import <expansion:celestials.glsl>
 #moj_import <expansion:planets.glsl>
 
@@ -20,8 +21,9 @@ out vec2 framePos;            // position inside the frame in pixels
 flat out ivec2 frameOrigin;   // top left pixel of the frame in the atlas
 flat out int frameSize;       // width and height of the frame, 0 for everything that isn't a sun or moon
 flat out int effect;
-out vec3 direction;           // direction in the world, only for the space dimension
+out vec3 direction;           // direction in the world for the space dimension, on Europa the one from sunToJupiter()
 flat out int drawsSpace;      // 1 for the quad that draws the sun and planets of the space dimension
+flat out int behindJupiter;   // 1 for the sun of Europa
 
 // visual/moon_angle in dimension_type/space.json of the datapack. Shader packs draw the texture of the moon,
 // so it is below the player there.
@@ -70,6 +72,7 @@ void main() {
     effect = FX_NONE;
     direction = vec3(0.0);
     drawsSpace = 0;
+    behindJupiter = 0;
 
     // the sun and moon are told apart by the scale the game gives them
     float size = length(ModelViewMat[0].xyz);
@@ -112,7 +115,15 @@ void main() {
     // Slide it over the flat plane the game draws it on. That keeps the edges level with the horizon,
     // turning it towards the player makes big bodies like Jupiter look tilted.
     vec3 pos = Position;
+    if (effect == FX_JUPITER) {
+        pos.xz *= JUPITER_HALO;
+        framePos = (framePos - 32.0) * JUPITER_HALO + 32.0;
+    }
     pos.xz = rotate(pos.xz, body.roll) * body.scale;
     pos.x += body.offset / size;
+    if (isMoon && dimension == DIM_EUROPA) {
+        behindJupiter = 1;
+        direction = sunToJupiter(vec3(pos.x * size, 100.0, pos.z * size), europaSunAngle());
+    }
     gl_Position = ProjMat * ModelViewMat * vec4(pos, 1.0);
 }

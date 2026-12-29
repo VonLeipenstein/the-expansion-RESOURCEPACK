@@ -203,5 +203,164 @@
         "sounds": [
             "expansion:mech/drill_loop"
         ]
+    },
+    "spaceship.engine": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/engine1",
+                "volume": 0.3333,
+                "attenuation_distance": 48
+            },
+            {
+                "name": "expansion:spaceship/engine2",
+                "volume": 0.3333,
+                "attenuation_distance": 48
+            }
+        ]
+    },
+    "spaceship.hover": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/hover1",
+                "volume": 0.5,
+                "attenuation_distance": 32
+            },
+            {
+                "name": "expansion:spaceship/hover2",
+                "volume": 0.5,
+                "attenuation_distance": 32
+            }
+        ]
+    },
+    "spaceship.hover_low": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/hover_low1",
+                "volume": 0.5,
+                "attenuation_distance": 32
+            },
+            {
+                "name": "expansion:spaceship/hover_low2",
+                "volume": 0.5,
+                "attenuation_distance": 32
+            }
+        ]
+    },
+    "spaceship.launch": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/launch",
+                "volume": 0.3333,
+                "attenuation_distance": 48
+            }
+        ]
+    },
+    "spaceship.shutdown": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/shutdown",
+                "volume": 0.5,
+                "attenuation_distance": 32
+            }
+        ]
+    },
+    "spaceship.touchdown": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/touchdown",
+                "volume": 0.5,
+                "attenuation_distance": 32
+            }
+        ]
+    },
+    "spaceship.hatch_open": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/hatch_open"
+            }
+        ]
+    },
+    "spaceship.hatch_close": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/hatch_close"
+            }
+        ]
+    },
+    "spaceship.cabin.engine": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/cabin/engine1"
+            },
+            {
+                "name": "expansion:spaceship/cabin/engine2"
+            },
+            {
+                "name": "expansion:spaceship/cabin/engine3"
+            }
+        ]
+    },
+    "spaceship.cabin.wind": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/cabin/wind1"
+            },
+            {
+                "name": "expansion:spaceship/cabin/wind2"
+            },
+            {
+                "name": "expansion:spaceship/cabin/wind3"
+            }
+        ]
+    },
+    "spaceship.cabin.cruise_on": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/cabin/cruise_on"
+            }
+        ]
+    },
+    "spaceship.cabin.cruise_off": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/cabin/cruise_off"
+            }
+        ]
+    },
+    "spaceship.cabin.boost": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/cabin/boost"
+            }
+        ]
+    },
+    "spaceship.cabin.entry": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/cabin/entry"
+            }
+        ]
+    },
+    "spaceship.cabin.warning": {
+        "category": "player",
+        "sounds": [
+            {
+                "name": "expansion:spaceship/cabin/warning"
+            }
+        ]
     }
 }

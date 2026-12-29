@@ -1,5 +1,5 @@
 // The sun and moon of every world. Edit this table to change a sky.
-// needs expansion:get_dimension.glsl and expansion:celestial_effects.glsl
+// needs expansion:get_dimension.glsl, expansion:celestial_effects.glsl and expansion:europa_eclipse.glsl
 
 // frames in textures/environment/celestial/sun.png (64x64 each, top to bottom)
 #define SUN_SUN        0
@@ -30,7 +30,7 @@ Celestial getSun(int dimension) {
         case DIM_SPACE:
         case DIM_ASTEROIDS: return Celestial(HIDDEN,         1.0,    0.0, 0.0, FX_NONE);
         case DIM_MOON:      return Celestial(SUN_SUN,        0.667, 10.0, 0.0, FX_SUN);
-        case DIM_EUROPA:    return Celestial(SUN_JUPITER,    1.43, -21.4, 0.0, FX_NONE);
+        case DIM_EUROPA:    return Celestial(SUN_JUPITER, JUPITER_SCALE, JUPITER_OFFSET, 0.0, FX_JUPITER);
         case DIM_VENUS:     return Celestial(SUN_SUN,        2.0,    0.0, 0.0, FX_SUN);
         case DIM_MARS:      return Celestial(SUN_SUN,        0.7,    0.0, 0.0, FX_SUN);
         case DIM_STORAGE:   return Celestial(HIDDEN,         1.0,    0.0, 0.0, FX_NONE);
@@ -42,7 +42,7 @@ Celestial getMoon(int dimension) {
     switch (dimension) {
         case DIM_ASTEROIDS: return Celestial(MOON_SUN,   0.5,    0.0,   0.0, FX_SUN);
         case DIM_MOON:      return Celestial(MOON_EARTH, 0.5,  -15.0, 180.0, FX_NONE);
-        case DIM_EUROPA:    return Celestial(MOON_SUN,   0.667, 46.7,   0.0, FX_SUN);
+        case DIM_EUROPA:    return Celestial(MOON_SUN, EUROPA_SUN_SCALE, EUROPA_SUN_OFFSET, 0.0, FX_SUN);
         case DIM_SPACE:     return Celestial(REAL_PLANETS, 1.0, 0.0, 0.0, FX_NONE);
         case DIM_JUPITER:
         case DIM_VENUS:

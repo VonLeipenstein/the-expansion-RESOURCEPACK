@@ -192,8 +192,8 @@
 		{
             "type": "bitmap",
             "file": "expansion:blocks/planetarium/icon.png",
-			"ascent": 8,
-			"height": 21.3,
+			"ascent": 29,
+			"height": 42.7,
 			"chars": ["\uff26"]
 		},
 		{

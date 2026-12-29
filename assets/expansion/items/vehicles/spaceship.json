@@ -7,121 +7,1527 @@
       {
         "when": "zwaluw",
         "model": {
-          "type": "minecraft:select",
-          "property": "minecraft:custom_model_data",
-          "index": 1,
-          "cases": [
+          "type": "minecraft:composite",
+          "models": [
             {
-              "when": "landed",
-              "model": {
-                "type": "minecraft:model",
-                "model": "expansion:vehicles/spaceship/skins/zwaluw/landed"
-              }
-            }
-          ],
-          "fallback": {
-            "type": "minecraft:composite",
-            "models": [
-              {
-                "type": "minecraft:model",
-                "model": "expansion:vehicles/spaceship/skins/zwaluw/zwaluw"
-              },
-              {
-                "type": "minecraft:range_dispatch",
-                "property": "minecraft:custom_model_data",
-                "index": 0,
-                "entries": [
+              "type": "minecraft:select",
+              "property": "minecraft:custom_model_data",
+              "index": 1,
+              "cases": [
+                {
+                  "when": "landed",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/skins/zwaluw/landed"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:composite",
+                "models": [
                   {
-                    "threshold": 1,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/1"
-                    }
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/skins/zwaluw/zwaluw"
                   },
                   {
-                    "threshold": 2,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/2"
-                    }
-                  },
-                  {
-                    "threshold": 3,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/3"
-                    }
-                  },
-                  {
-                    "threshold": 4,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/4"
-                    }
-                  },
-                  {
-                    "threshold": 5,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/5"
-                    }
-                  },
-                  {
-                    "threshold": 6,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/6"
-                    }
-                  },
-                  {
-                    "threshold": 11,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/1"
-                    }
-                  },
-                  {
-                    "threshold": 12,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/2"
-                    }
-                  },
-                  {
-                    "threshold": 13,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/3"
-                    }
-                  },
-                  {
-                    "threshold": 14,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/4"
-                    }
-                  },
-                  {
-                    "threshold": 15,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/5"
-                    }
-                  },
-                  {
-                    "threshold": 16,
-                    "model": {
-                      "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/6"
+                    "type": "minecraft:range_dispatch",
+                    "property": "minecraft:custom_model_data",
+                    "index": 0,
+                    "entries": [
+                      {
+                        "threshold": 1,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/1"
+                        }
+                      },
+                      {
+                        "threshold": 2,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/2"
+                        }
+                      },
+                      {
+                        "threshold": 3,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/3"
+                        }
+                      },
+                      {
+                        "threshold": 4,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/4"
+                        }
+                      },
+                      {
+                        "threshold": 5,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/5"
+                        }
+                      },
+                      {
+                        "threshold": 6,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/hydrogen/6"
+                        }
+                      },
+                      {
+                        "threshold": 11,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/1"
+                        }
+                      },
+                      {
+                        "threshold": 12,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/2"
+                        }
+                      },
+                      {
+                        "threshold": 13,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/3"
+                        }
+                      },
+                      {
+                        "threshold": 14,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/4"
+                        }
+                      },
+                      {
+                        "threshold": 15,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/5"
+                        }
+                      },
+                      {
+                        "threshold": 16,
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/skins/zwaluw/engine_flame/lacrymae/6"
+                        }
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:empty"
                     }
                   }
-                ],
-                "fallback": {
-                  "type": "minecraft:empty"
-                }
+                ]
               }
-            ]
-          }
+            },
+            {
+              "type": "minecraft:range_dispatch",
+              "property": "minecraft:custom_model_data",
+              "index": 1,
+              "entries": [
+                {
+                  "threshold": 11,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/11",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 12,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/12",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 13,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/13",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 14,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/14",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 21,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/21",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 22,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/22",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 23,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/23",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 24,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/24",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 31,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/31",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 32,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/32",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 33,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/33",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 34,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/34",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 41,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/41",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 42,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/42",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 43,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/43",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 44,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/44",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 51,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/51",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 52,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/52",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 53,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/53",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 54,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/54",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 61,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/61",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 62,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/62",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 63,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/63",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 64,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/64",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 71,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/71",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 72,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/72",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 73,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/73",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 74,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/74",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 81,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/81",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 82,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/82",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 83,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/83",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 84,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/84",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 91,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/91",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 92,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/92",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 93,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/93",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 94,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/94",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 101,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/101",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 102,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/102",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 103,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/103",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 104,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/104",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 111,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/111",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 112,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/112",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 113,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/113",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 114,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/114",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 121,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/121",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 122,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/122",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 123,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/123",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 124,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/124",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 131,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/131",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 132,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/132",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 133,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/133",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 134,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/134",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 151,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/151",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 152,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/152",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 153,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/153",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 154,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/154",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 161,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/161",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 162,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/162",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 163,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/163",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 164,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/164",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 171,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/171",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 172,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/172",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 173,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/173",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 174,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/174",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 181,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/181",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 182,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/182",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 183,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/183",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 184,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/184",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 191,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/191",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 192,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/192",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 193,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/193",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 194,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/194",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 201,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/201",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 202,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/202",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 203,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/203",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 204,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/204",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 211,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/211",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 212,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/212",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 213,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/213",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 214,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/214",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 221,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/221",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 222,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/222",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 223,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/223",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 224,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/224",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 231,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/231",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 232,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/232",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 233,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/233",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 234,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/234",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 241,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/241",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 242,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/242",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 243,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/243",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 244,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/244",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 251,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/251",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 252,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/252",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 253,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/253",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 254,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/254",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 261,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/261",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 262,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/262",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 263,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/263",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 264,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/264",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 271,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/271",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 272,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/272",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 273,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/273",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 274,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/274",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 301,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/301",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 302,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/302",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                },
+                {
+                  "threshold": 303,
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "expansion:vehicles/spaceship/shield/zwaluw/303",
+                    "tints": [
+                      {
+                        "type": "minecraft:constant",
+                        "value": 7265535
+                      }
+                    ]
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            }
+          ]
         }
       },
       {
@@ -139,13 +1545,31 @@
             }
           ],
           "fallback": {
-            "type": "minecraft:select",
-            "property": "minecraft:custom_model_data",
-            "index": 1,
-            "cases": [
+            "type": "minecraft:composite",
+            "models": [
               {
-                "when": "landed",
-                "model": {
+                "type": "minecraft:select",
+                "property": "minecraft:custom_model_data",
+                "index": 1,
+                "cases": [
+                  {
+                    "when": "landed",
+                    "model": {
+                      "type": "minecraft:composite",
+                      "models": [
+                        {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/spaceship_parent"
+                        },
+                        {
+                          "type": "minecraft:model",
+                          "model": "expansion:vehicles/spaceship/spaceship_landed"
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "fallback": {
                   "type": "minecraft:composite",
                   "models": [
                     {
@@ -154,119 +1578,1507 @@
                     },
                     {
                       "type": "minecraft:model",
-                      "model": "expansion:vehicles/spaceship/spaceship_landed"
+                      "model": "expansion:vehicles/spaceship/spaceship"
+                    },
+                    {
+                      "type": "minecraft:range_dispatch",
+                      "property": "minecraft:custom_model_data",
+                      "index": 0,
+                      "entries": [
+                        {
+                          "threshold": 1,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/1"
+                          }
+                        },
+                        {
+                          "threshold": 2,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/2"
+                          }
+                        },
+                        {
+                          "threshold": 3,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/3"
+                          }
+                        },
+                        {
+                          "threshold": 4,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/4"
+                          }
+                        },
+                        {
+                          "threshold": 5,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/5"
+                          }
+                        },
+                        {
+                          "threshold": 6,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/6"
+                          }
+                        },
+                        {
+                          "threshold": 11,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/1"
+                          }
+                        },
+                        {
+                          "threshold": 12,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/2"
+                          }
+                        },
+                        {
+                          "threshold": 13,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/3"
+                          }
+                        },
+                        {
+                          "threshold": 14,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/4"
+                          }
+                        },
+                        {
+                          "threshold": 15,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/5"
+                          }
+                        },
+                        {
+                          "threshold": 16,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/6"
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:empty"
+                      }
                     }
                   ]
                 }
-              }
-            ],
-            "fallback": {
-              "type": "minecraft:composite",
-              "models": [
-                {
-                  "type": "minecraft:model",
-                  "model": "expansion:vehicles/spaceship/spaceship_parent"
-                },
-                {
-                  "type": "minecraft:model",
-                  "model": "expansion:vehicles/spaceship/spaceship"
-                },
-                {
-                  "type": "minecraft:range_dispatch",
-                  "property": "minecraft:custom_model_data",
-                  "index": 0,
-                  "entries": [
-                    {
-                      "threshold": 1,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/1"
-                      }
-                    },
-                    {
-                      "threshold": 2,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/2"
-                      }
-                    },
-                    {
-                      "threshold": 3,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/3"
-                      }
-                    },
-                    {
-                      "threshold": 4,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/4"
-                      }
-                    },
-                    {
-                      "threshold": 5,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/5"
-                      }
-                    },
-                    {
-                      "threshold": 6,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/hydrogen/6"
-                      }
-                    },
-                    {
-                      "threshold": 11,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/1"
-                      }
-                    },
-                    {
-                      "threshold": 12,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/2"
-                      }
-                    },
-                    {
-                      "threshold": 13,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/3"
-                      }
-                    },
-                    {
-                      "threshold": 14,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/4"
-                      }
-                    },
-                    {
-                      "threshold": 15,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/5"
-                      }
-                    },
-                    {
-                      "threshold": 16,
-                      "model": {
-                        "type": "minecraft:model",
-                        "model": "expansion:vehicles/spaceship/engine_flame/lacrymae/6"
-                      }
+              },
+              {
+                "type": "minecraft:range_dispatch",
+                "property": "minecraft:custom_model_data",
+                "index": 1,
+                "entries": [
+                  {
+                    "threshold": 11,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/11",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
                     }
-                  ],
-                  "fallback": {
-                    "type": "minecraft:empty"
+                  },
+                  {
+                    "threshold": 12,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/12",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 13,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/13",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 14,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/14",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 21,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/21",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 22,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/22",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 23,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/23",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 24,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/24",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 31,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/31",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 32,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/32",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 33,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/33",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 34,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/34",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 41,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/41",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 42,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/42",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 43,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/43",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 44,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/44",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 51,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/51",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 52,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/52",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 53,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/53",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 54,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/54",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 61,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/61",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 62,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/62",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 63,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/63",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 64,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/64",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 71,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/71",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 72,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/72",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 73,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/73",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 74,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/74",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 81,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/81",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 82,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/82",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 83,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/83",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 84,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/84",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 91,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/91",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 92,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/92",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 93,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/93",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 94,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/94",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 101,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/101",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 102,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/102",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 103,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/103",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 104,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/104",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 111,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/111",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 112,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/112",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 113,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/113",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 114,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/114",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 121,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/121",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 122,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/122",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 123,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/123",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 124,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/124",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 131,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/131",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 132,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/132",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 133,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/133",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 134,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/134",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 151,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/151",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 152,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/152",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 153,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/153",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 154,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/154",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 161,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/161",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 162,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/162",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 163,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/163",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 164,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/164",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 171,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/171",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 172,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/172",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 173,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/173",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 174,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/174",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 181,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/181",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 182,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/182",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 183,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/183",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 184,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/184",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 191,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/191",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 192,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/192",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 193,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/193",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 194,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/194",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 201,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/201",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 202,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/202",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 203,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/203",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 204,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/204",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 211,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/211",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 212,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/212",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 213,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/213",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 214,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/214",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 221,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/221",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 222,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/222",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 223,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/223",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 224,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/224",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 231,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/231",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 232,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/232",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 233,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/233",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 234,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/234",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 241,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/241",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 242,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/242",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 243,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/243",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 244,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/244",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 251,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/251",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 252,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/252",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 253,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/253",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 254,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/254",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 261,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/261",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 262,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/262",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 263,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/263",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 264,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/264",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 271,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/271",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 272,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/272",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 273,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/273",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 274,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/274",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 301,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/301",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 302,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/302",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 303,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "expansion:vehicles/spaceship/shield/spaceship/303",
+                      "tints": [
+                        {
+                          "type": "minecraft:constant",
+                          "value": 7265535
+                        }
+                      ]
+                    }
                   }
+                ],
+                "fallback": {
+                  "type": "minecraft:empty"
                 }
-              ]
-            }
+              }
+            ]
           }
         }
       }

@@ -1,0 +1,7 @@
+{
+ "parent": "expansion:vfx/rail_line/0",
+ "textures": {
+  "0": "expansion:vfx/light_2",
+  "particle": "expansion:vfx/light_2"
+ }
+}

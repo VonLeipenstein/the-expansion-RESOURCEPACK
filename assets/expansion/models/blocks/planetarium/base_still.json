@@ -1,0 +1,6 @@
+{
+    "parent": "expansion:blocks/planetarium/base",
+    "textures": {
+        "block": "expansion:blocks/planetarium/block_still"
+    }
+}

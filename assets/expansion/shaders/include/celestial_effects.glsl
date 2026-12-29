@@ -1,6 +1,7 @@
 #define FX_NONE       0
 #define FX_SUN        1
 #define FX_BLACK_HOLE 2
+#define FX_JUPITER    3 // drawn by jupiterColor() in europa_eclipse.glsl
 
 // GameTime runs from 0 to 1 in 24000 ticks. Only whole cycles are used, so the loop has no visible jump.
 #define TAU 6.28318530718

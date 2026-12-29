@@ -1,0 +1,63 @@
+{
+    "textures": {
+        "parts": "expansion:blocks/planetarium/parts",
+        "particle": "expansion:blocks/machine_bottom"
+    },
+    "elements": [
+        {
+            "from": [6.25, -5.85, 6.25],
+            "to": [9.75, -4.25, 9.75],
+            "faces": {
+                "north": {"uv": [4.625, 0.0, 5.5, 0.5], "texture": "#parts"},
+                "east": {"uv": [4.625, 0.0, 5.5, 0.5], "texture": "#parts"},
+                "south": {"uv": [4.625, 0.0, 5.5, 0.5], "texture": "#parts"},
+                "west": {"uv": [4.625, 0.0, 5.5, 0.5], "texture": "#parts"},
+                "up": {"uv": [5.5, 0.0, 6.375, 0.875], "texture": "#parts"}
+            }
+        },
+        {
+            "from": [6.5, -4.25, 6.5],
+            "to": [9.5, -2.75, 9.5],
+            "faces": {
+                "north": {"uv": [6.375, 0.0, 7.125, 0.375], "texture": "#parts"},
+                "east": {"uv": [6.375, 0.0, 7.125, 0.375], "texture": "#parts"},
+                "south": {"uv": [6.375, 0.0, 7.125, 0.375], "texture": "#parts"},
+                "west": {"uv": [6.375, 0.0, 7.125, 0.375], "texture": "#parts"},
+                "up": {"uv": [7.125, 0.0, 7.875, 0.75], "texture": "#parts"}
+            }
+        },
+        {
+            "from": [6.75, -2.75, 6.75],
+            "to": [9.25, -1.75, 9.25],
+            "faces": {
+                "north": {"uv": [7.875, 0.0, 8.5, 0.25], "texture": "#parts"},
+                "east": {"uv": [7.875, 0.0, 8.5, 0.25], "texture": "#parts"},
+                "south": {"uv": [7.875, 0.0, 8.5, 0.25], "texture": "#parts"},
+                "west": {"uv": [7.875, 0.0, 8.5, 0.25], "texture": "#parts"},
+                "up": {"uv": [8.5, 0.0, 9.125, 0.625], "texture": "#parts"}
+            }
+        },
+        {
+            "from": [7.0, -1.75, 7.0],
+            "to": [9.0, -0.75, 9.0],
+            "faces": {
+                "north": {"uv": [9.125, 0.0, 9.625, 0.25], "texture": "#parts"},
+                "east": {"uv": [9.125, 0.0, 9.625, 0.25], "texture": "#parts"},
+                "south": {"uv": [9.125, 0.0, 9.625, 0.25], "texture": "#parts"},
+                "west": {"uv": [9.125, 0.0, 9.625, 0.25], "texture": "#parts"},
+                "up": {"uv": [9.625, 0.0, 10.125, 0.5], "texture": "#parts"}
+            }
+        },
+        {
+            "from": [7.5, -0.75, 7.5],
+            "to": [8.5, 8.0, 8.5],
+            "faces": {
+                "north": {"uv": [10.125, 0.0, 10.375, 2.25], "texture": "#parts"},
+                "east": {"uv": [10.125, 0.0, 10.375, 2.25], "texture": "#parts"},
+                "south": {"uv": [10.125, 0.0, 10.375, 2.25], "texture": "#parts"},
+                "west": {"uv": [10.125, 0.0, 10.375, 2.25], "texture": "#parts"},
+                "up": {"uv": [10.375, 0.0, 10.625, 0.25], "texture": "#parts"}
+            }
+        }
+    ]
+}

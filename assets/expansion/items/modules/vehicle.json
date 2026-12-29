@@ -204,12 +204,12 @@
         }
       },
       {
-        "when": "ship_scanner",
+        "when": "ship_emp",
         "model": {
           "type": "minecraft:composite",
           "models": [
             {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
-            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/scanner"}
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/emp"}
           ]
         }
       },
@@ -254,12 +254,12 @@
         }
       },
       {
-        "when": "ship_lance",
+        "when": "ship_railgun",
         "model": {
           "type": "minecraft:composite",
           "models": [
             {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_nebulanium_frame"},
-            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/lance"}
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/railgun"}
           ]
         }
       },
@@ -377,6 +377,36 @@
             }
           ],
           "fallback": {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/speed1"}
+        }
+      },
+      {
+        "when": "ship_autopilot",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/autopilot"}
+          ]
+        }
+      },
+      {
+        "when": "ship_reverse",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_steel_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/reverse"}
+          ]
+        }
+      },
+      {
+        "when": "ship_rockets",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship_titanium_frame"},
+            {"type": "minecraft:model", "model": "expansion:items/modules/vehicle/spaceship/rockets"}
+          ]
         }
       }
     ],

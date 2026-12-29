@@ -19,6 +19,7 @@ out float sphericalVertexDistance;
 out float cylindricalVertexDistance;
 out vec4 vertexColor;
 out vec4 lightColor;
+out vec3 lightPosition;
 out vec2 texCoord0;
 out vec2 texCoord1;
 out vec2 texCoord2;
@@ -30,6 +31,7 @@ void main() {
     cylindricalVertexDistance = fog_cylindrical_distance(Position);
     vertexColor = minecraft_mix_light(Light0_Direction, Light1_Direction, Normal, Color) * texelFetch(Sampler2, UV2 / 16, 0);
     lightColor = Color; // without shadow, for textures that give light (see the .fsh). The rest is vanilla
+    lightPosition = Position;
     texCoord0 = UV0;
     texCoord1 = UV1;
     texCoord2 = UV2;

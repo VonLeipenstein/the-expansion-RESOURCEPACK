@@ -1,19 +1,164 @@
 {
+ "hand_animation_on_swap": false,
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "expansion:items/railgun/railgun"
+  },
+  "cases": [
+   {
+    "when": "gui",
     "model": {
-        "type": "minecraft:select",
-        "property": "minecraft:display_context",
-        "cases": [
-            {
-                "when": "gui",
-                "model": {
-                    "type": "minecraft:model",
-                    "model": "expansion:items/railgun/icon"
-                }
-            }
-        ],
-        "fallback": {
-            "type": "minecraft:model",
-            "model": "expansion:items/railgun/railgun"
-        }
+     "type": "minecraft:model",
+     "model": "expansion:items/railgun/icon"
     }
+   },
+   {
+    "when": [
+     "firstperson_righthand",
+     "firstperson_lefthand",
+     "thirdperson_righthand",
+     "thirdperson_lefthand"
+    ],
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:model",
+       "model": "expansion:items/railgun/railgun"
+      },
+      {
+       "type": "minecraft:range_dispatch",
+       "property": "minecraft:custom_model_data",
+       "index": 0,
+       "fallback": {
+        "type": "minecraft:empty"
+       },
+       "entries": [
+        {
+         "threshold": 1,
+         "model": {
+          "type": "minecraft:model",
+          "model": "expansion:items/railgun/glow/1",
+          "tints": [
+           {
+            "type": "minecraft:constant",
+            "value": 16767091
+           }
+          ]
+         }
+        },
+        {
+         "threshold": 2,
+         "model": {
+          "type": "minecraft:model",
+          "model": "expansion:items/railgun/glow/2",
+          "tints": [
+           {
+            "type": "minecraft:constant",
+            "value": 16767091
+           }
+          ]
+         }
+        },
+        {
+         "threshold": 3,
+         "model": {
+          "type": "minecraft:model",
+          "model": "expansion:items/railgun/glow/3",
+          "tints": [
+           {
+            "type": "minecraft:constant",
+            "value": 16767091
+           }
+          ]
+         }
+        },
+        {
+         "threshold": 4,
+         "model": {
+          "type": "minecraft:model",
+          "model": "expansion:items/railgun/glow/4",
+          "tints": [
+           {
+            "type": "minecraft:constant",
+            "value": 16767091
+           }
+          ]
+         }
+        },
+        {
+         "threshold": 5,
+         "model": {
+          "type": "minecraft:model",
+          "model": "expansion:items/railgun/glow/5",
+          "tints": [
+           {
+            "type": "minecraft:constant",
+            "value": 16767091
+           }
+          ]
+         }
+        },
+        {
+         "threshold": 6,
+         "model": {
+          "type": "minecraft:model",
+          "model": "expansion:items/railgun/glow/6",
+          "tints": [
+           {
+            "type": "minecraft:constant",
+            "value": 16767091
+           }
+          ]
+         }
+        },
+        {
+         "threshold": 7,
+         "model": {
+          "type": "minecraft:model",
+          "model": "expansion:items/railgun/glow/7",
+          "tints": [
+           {
+            "type": "minecraft:constant",
+            "value": 16777215
+           }
+          ]
+         }
+        },
+        {
+         "threshold": 8,
+         "model": {
+          "type": "minecraft:model",
+          "model": "expansion:items/railgun/glow/6",
+          "tints": [
+           {
+            "type": "minecraft:constant",
+            "value": 16756796
+           }
+          ]
+         }
+        },
+        {
+         "threshold": 9,
+         "model": {
+          "type": "minecraft:model",
+          "model": "expansion:items/railgun/glow/6",
+          "tints": [
+           {
+            "type": "minecraft:constant",
+            "value": 15749132
+           }
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ }
 }

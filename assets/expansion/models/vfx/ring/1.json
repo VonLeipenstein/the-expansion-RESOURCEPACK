@@ -1,0 +1,7 @@
+{
+ "parent": "expansion:vfx/ring/0",
+ "textures": {
+  "0": "expansion:vfx/ring_1",
+  "particle": "expansion:vfx/ring_1"
+ }
+}

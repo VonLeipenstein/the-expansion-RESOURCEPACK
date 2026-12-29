@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "expansion:font/cockpit/ammo_energy.png",
+      "ascent": -9,
+      "height": 3,
+      "chars": [
+        "0123456789"
+      ]
+    }
+  ]
+}

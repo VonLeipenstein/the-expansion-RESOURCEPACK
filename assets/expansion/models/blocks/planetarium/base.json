@@ -1,0 +1,91 @@
+{
+    "textures": {
+        "parts": "expansion:blocks/planetarium/parts",
+        "particle": "expansion:blocks/machine_bottom",
+        "block": "expansion:blocks/planetarium/block",
+        "side": "expansion:blocks/planetarium/side",
+        "top": "expansion:blocks/planetarium/top",
+        "bottom": "expansion:blocks/machine_bottom"
+    },
+    "texture_size": [16, 16],
+    "elements": [
+        {
+            "from": [0, 0, 0],
+            "to": [16, 16, 16],
+            "faces": {
+                "north": {"uv": [0, 0, 16, 16], "texture": "#block"},
+                "east": {"uv": [0, 0, 16, 16], "texture": "#side"},
+                "south": {"uv": [0, 0, 16, 16], "texture": "#block"},
+                "west": {"uv": [0, 0, 16, 16], "texture": "#side"},
+                "up": {"uv": [0, 0, 16, 16], "texture": "#top"},
+                "down": {"uv": [0, 0, 16, 16], "texture": "#bottom"}
+            }
+        },
+        {
+            "from": [1, 16, 1],
+            "to": [3, 18, 3],
+            "faces": {
+                "north": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "east": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "south": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "west": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "up": {"uv": [0.25, 0.0, 0.5, 0.25], "texture": "#parts"}
+            }
+        },
+        {
+            "from": [1.5, 18, 1.5],
+            "to": [2.5, 18.5, 2.5],
+            "faces": {
+                "north": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "east": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "south": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "west": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "up": {"uv": [0.625, 0.0, 0.75, 0.125], "texture": "#parts"}
+            }
+        },
+        {
+            "from": [13, 16, 1],
+            "to": [15, 18, 3],
+            "faces": {
+                "north": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "east": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "south": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "west": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "up": {"uv": [0.25, 0.0, 0.5, 0.25], "texture": "#parts"}
+            }
+        },
+        {
+            "from": [13.5, 18, 1.5],
+            "to": [14.5, 18.5, 2.5],
+            "faces": {
+                "north": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "east": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "south": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "west": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "up": {"uv": [0.625, 0.0, 0.75, 0.125], "texture": "#parts"}
+            }
+        },
+        {
+            "from": [1, 16, 13],
+            "to": [3, 18, 15],
+            "faces": {
+                "north": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "east": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "south": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "west": {"uv": [0.0, 0.0, 0.25, 0.25], "texture": "#parts"},
+                "up": {"uv": [0.25, 0.0, 0.5, 0.25], "texture": "#parts"}
+            }
+        },
+        {
+            "from": [1.5, 18, 13.5],
+            "to": [2.5, 18.5, 14.5],
+            "faces": {
+                "north": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "east": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "south": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "west": {"uv": [0.5, 0.0, 0.625, 0.125], "texture": "#parts"},
+                "up": {"uv": [0.625, 0.0, 0.75, 0.125], "texture": "#parts"}
+            }
+        }
+    ]
+}

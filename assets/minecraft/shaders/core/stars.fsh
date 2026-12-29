@@ -8,6 +8,7 @@
 #moj_import <expansion:space_sky.glsl>
 #moj_import <expansion:pocket_space.glsl>
 #moj_import <expansion:view_message.glsl>
+#moj_import <expansion:europa_eclipse.glsl>
 
 in vec3 direction;
 flat in int dimension;
@@ -26,6 +27,9 @@ void main() {
         fragColor = signSky(pocketSpaceSky(things, dir, GameTime) * ColorModulator.a);
         return;
     }
+
+    // colors are added to the ones behind them, so without this the stars shine through the dark side of Jupiter
+    if (dimension == DIM_EUROPA && isJupiter(getJupiterPixel(sunToJupiter(dir, europaSunAngle())))) discard;
 
     // the star brightness of the dimension, it goes down to 0 while it rains
     float brightness = ColorModulator.a;

@@ -1,0 +1,7 @@
+{
+ "parent": "expansion:vfx/sparks/6/0",
+ "textures": {
+  "0": "expansion:vfx/light_1",
+  "particle": "expansion:vfx/light_1"
+ }
+}

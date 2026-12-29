@@ -10,6 +10,7 @@
 #moj_import <expansion:planets.glsl>
 #moj_import <expansion:view_message.glsl>
 #moj_import <expansion:space_view.glsl>
+#moj_import <expansion:europa_eclipse.glsl>
 
 in vec2 texCoord0;
 in vec2 framePos;
@@ -18,6 +19,7 @@ flat in int frameSize;
 flat in int effect;
 in vec3 direction;
 flat in int drawsSpace;
+flat in int behindJupiter;
 
 uniform sampler2D Sampler0;
 
@@ -30,6 +32,14 @@ void main() {
         vec3 dir = normalize(direction);
         float pixelAngle = length(dFdy(direction)) / length(direction);
         fragColor = signSky(spaceView(Sampler0, frameOrigin, dir, pixelAngle, GameTime) * ColorModulator.a);
+        return;
+    }
+
+    if (behindJupiter == 1 && isJupiter(getJupiterPixel(direction))) discard;
+
+    if (effect == FX_JUPITER) {
+        vec3 art = isJupiter(framePos) ? texelFetch(Sampler0, frameOrigin + ivec2(floor(framePos)), 0).rgb : vec3(0.0);
+        fragColor = vec4(jupiterColor(framePos, art, europaSunAngle()), 1.0) * ColorModulator;
         return;
     }
 
